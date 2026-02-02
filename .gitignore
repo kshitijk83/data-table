@@ -25,3 +25,10 @@ dist-ssr
 
 *storybook.log
 storybook-static
+
+# Environment files (keep .env.production and .env.development)
+.env.local
+.env.*.local
+
+# Vercel
+.vercel

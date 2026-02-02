@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { useTableStore } from '@/store'
 import { Character } from '@/types'
 
-const API_URL = 'http://localhost:3001/characters'
+const API_URL = import.meta.env.VITE_API_URL || '/api/characters'
 
 export function useCharacters() {
   const { setCharacters, setLoading, setError, characters, isLoading, error } = useTableStore()
