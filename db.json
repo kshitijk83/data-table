@@ -1,0 +1,8404 @@
+{
+  "characters": [
+    {
+      "id": "SoMFjScqUh",
+      "name": "Naruto Uzumaki",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2608
+    },
+    {
+      "id": "T6VaPrEpNZ",
+      "name": "Sasuke Uchiha",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8718
+    },
+    {
+      "id": "C6ojfeVH93",
+      "name": "Sakura Haruno",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 248
+    },
+    {
+      "id": "ZjiWEmDhun",
+      "name": "Kakashi Hatake",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 9723
+    },
+    {
+      "id": "HF03f_BY_i",
+      "name": "Hinata Hyuga",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 4787
+    },
+    {
+      "id": "dzqaAR2gJj",
+      "name": "Shikamaru Nara",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 6756
+    },
+    {
+      "id": "y5XnZSEw2g",
+      "name": "Ino Yamanaka",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 6410
+    },
+    {
+      "id": "pfJrfJ19Jw",
+      "name": "Choji Akimichi",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1101
+    },
+    {
+      "id": "id6BUmuHM0",
+      "name": "Rock Lee",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 9047
+    },
+    {
+      "id": "6xIuafCNY5",
+      "name": "Neji Hyuga",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5560
+    },
+    {
+      "id": "8RqUdxrpFD",
+      "name": "Tenten",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 9194
+    },
+    {
+      "id": "zXdmVAar0i",
+      "name": "Might Guy",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 4697
+    },
+    {
+      "id": "HIlImsXDNP",
+      "name": "Gaara",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8981
+    },
+    {
+      "id": "fbPIRFuCVZ",
+      "name": "Temari",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 791
+    },
+    {
+      "id": "5cG12aZ-DY",
+      "name": "Kankuro",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 9591
+    },
+    {
+      "id": "tIqyTqXlRn",
+      "name": "Jiraiya",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 303
+    },
+    {
+      "id": "F9NgxobzAV",
+      "name": "Tsunade",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 6307
+    },
+    {
+      "id": "QzQs5InraS",
+      "name": "Orochimaru",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 2533
+    },
+    {
+      "id": "r_YZt1cIbo",
+      "name": "Itachi Uchiha",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5154
+    },
+    {
+      "id": "nOojIWHLLO",
+      "name": "Kisame Hoshigaki",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 838
+    },
+    {
+      "id": "UlaplzGo0R",
+      "name": "Deidara",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 7458
+    },
+    {
+      "id": "xAIXBT3kNt",
+      "name": "Sasori",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9379
+    },
+    {
+      "id": "K5Zh_ocYpb",
+      "name": "Pain",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1454
+    },
+    {
+      "id": "T-W-xLXMe4",
+      "name": "Konan",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 8233
+    },
+    {
+      "id": "lO0ZfRqdjl",
+      "name": "Obito Uchiha",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 1076
+    },
+    {
+      "id": "J-OK_uD6uG",
+      "name": "Madara Uchiha",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 4883
+    },
+    {
+      "id": "Fnn-d5WUR8",
+      "name": "Hashirama Senju",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2626
+    },
+    {
+      "id": "lBMp9vXpb_",
+      "name": "Tobirama Senju",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3602
+    },
+    {
+      "id": "l0eav_FRmh",
+      "name": "Hiruzen Sarutobi",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 5038
+    },
+    {
+      "id": "pZFa5Y7r-5",
+      "name": "Minato Namikaze",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3628
+    },
+    {
+      "id": "DCcJE1Z0m5",
+      "name": "Kushina Uzumaki",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1861
+    },
+    {
+      "id": "adchrMPJvf",
+      "name": "Asuma Sarutobi",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 5019
+    },
+    {
+      "id": "3IiGGlRPZC",
+      "name": "Kurenai Yuhi",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4701
+    },
+    {
+      "id": "CM5AXT8Rwc",
+      "name": "Shino Aburame",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5378
+    },
+    {
+      "id": "MEuiuRCJik",
+      "name": "Kiba Inuzuka",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 8510
+    },
+    {
+      "id": "Sh4f9qhopU",
+      "name": "Akamaru",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3298
+    },
+    {
+      "id": "S2LWD-t6V9",
+      "name": "Iruka Umino",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7546
+    },
+    {
+      "id": "wmOiOhYO3T",
+      "name": "Anko Mitarashi",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 1786
+    },
+    {
+      "id": "Yl2fo88qIy",
+      "name": "Yamato",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 4653
+    },
+    {
+      "id": "Gync6Q-FRr",
+      "name": "Sai",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7292
+    },
+    {
+      "id": "6ZnhuCpLJ0",
+      "name": "Killer Bee",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 9106
+    },
+    {
+      "id": "SGbV1tqDCv",
+      "name": "A (Raikage)",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 2802
+    },
+    {
+      "id": "0vBbaOdVu_",
+      "name": "Mei Terumi",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 8101
+    },
+    {
+      "id": "vBQBXZ2y5h",
+      "name": "Onoki",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4147
+    },
+    {
+      "id": "6yQ-Q7eomR",
+      "name": "Danzo Shimura",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6391
+    },
+    {
+      "id": "dGp9pTl81-",
+      "name": "Kabuto Yakushi",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 260
+    },
+    {
+      "id": "Ldw8eHKxyQ",
+      "name": "Hidan",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1376
+    },
+    {
+      "id": "vu0G-d5ike",
+      "name": "Kakuzu",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8194
+    },
+    {
+      "id": "inLzashwOD",
+      "name": "Zetsu",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 8870
+    },
+    {
+      "id": "vYEWC6c-k8",
+      "name": "Nagato",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2284
+    },
+    {
+      "id": "658-7eGrAG",
+      "name": "Yahiko",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1746
+    },
+    {
+      "id": "3wmjhIJ6CF",
+      "name": "Shisui Uchiha",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 8989
+    },
+    {
+      "id": "CpI-wwbd4q",
+      "name": "Izuna Uchiha",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 8680
+    },
+    {
+      "id": "FytEEHSPYl",
+      "name": "Indra Otsutsuki",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4272
+    },
+    {
+      "id": "KZdrF_WFRy",
+      "name": "Ashura Otsutsuki",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6008
+    },
+    {
+      "id": "jnMilF79hD",
+      "name": "Hagoromo Otsutsuki",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9438
+    },
+    {
+      "id": "jzZbIYnhAt",
+      "name": "Kaguya Otsutsuki",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6229
+    },
+    {
+      "id": "bsrpNpLSs0",
+      "name": "Hamura Otsutsuki",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3567
+    },
+    {
+      "id": "RGCD6Q5_8U",
+      "name": "Toneri Otsutsuki",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 2590
+    },
+    {
+      "id": "1Z6HcBlIew",
+      "name": "Momoshiki Otsutsuki",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7465
+    },
+    {
+      "id": "HkLSUcY4u9",
+      "name": "Kinshiki Otsutsuki",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 6568
+    },
+    {
+      "id": "eZwpKLoQne",
+      "name": "Boruto Uzumaki",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 293
+    },
+    {
+      "id": "0I5SMt0fGg",
+      "name": "Sarada Uchiha",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8194
+    },
+    {
+      "id": "-tKiRj56Li",
+      "name": "Mitsuki",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 4713
+    },
+    {
+      "id": "l3tOwE3yMF",
+      "name": "Kawaki",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 490
+    },
+    {
+      "id": "YxU91bvSGQ",
+      "name": "Himawari Uzumaki",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6230
+    },
+    {
+      "id": "RA6Mx9EZAc",
+      "name": "Konohamaru Sarutobi",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 9220
+    },
+    {
+      "id": "z9UfKVieU3",
+      "name": "Hanabi Hyuga",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 7808
+    },
+    {
+      "id": "SKaURHjXvk",
+      "name": "Metal Lee",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7524
+    },
+    {
+      "id": "3qYah1jxi1",
+      "name": "Inojin Yamanaka",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 812
+    },
+    {
+      "id": "sy1038q6zG",
+      "name": "Shikadai Nara",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3625
+    },
+    {
+      "id": "gT2Q9PiopV",
+      "name": "Chocho Akimichi",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 8790
+    },
+    {
+      "id": "0m93oKGITn",
+      "name": "Zabuza Momochi",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3011
+    },
+    {
+      "id": "SHUok9Hdta",
+      "name": "Haku",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 756
+    },
+    {
+      "id": "jvkkU0KhEh",
+      "name": "Suigetsu Hozuki",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8388
+    },
+    {
+      "id": "l6D3SQZ3U4",
+      "name": "Karin Uzumaki",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 2376
+    },
+    {
+      "id": "GI6tkjc3d1",
+      "name": "Jugo",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 1411
+    },
+    {
+      "id": "l484Lnc5dk",
+      "name": "Tayuya",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 7235
+    },
+    {
+      "id": "-9k7ffEfFE",
+      "name": "Kidomaru",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2087
+    },
+    {
+      "id": "rbp4oH5M-V",
+      "name": "Sakon",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6282
+    },
+    {
+      "id": "1v-TocxD3h",
+      "name": "Jirobo",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 7940
+    },
+    {
+      "id": "11Z_M_UDxd",
+      "name": "Kimimaro",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3157
+    },
+    {
+      "id": "f80a7FIL2I",
+      "name": "Guren",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 4676
+    },
+    {
+      "id": "ceLr6epluW",
+      "name": "Utakata",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7036
+    },
+    {
+      "id": "4etkSMGYiG",
+      "name": "Fu",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 8203
+    },
+    {
+      "id": "xUbcuMGOmv",
+      "name": "Han",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3105
+    },
+    {
+      "id": "EP1Rs3tM6c",
+      "name": "Roshi",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 8333
+    },
+    {
+      "id": "AiVzQdkuZ9",
+      "name": "Yagura",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2934
+    },
+    {
+      "id": "YRbb_AMn_1",
+      "name": "Chiyo",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 4392
+    },
+    {
+      "id": "UlDlNoJm98",
+      "name": "Ebizo",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7966
+    },
+    {
+      "id": "Xb0dKZoDZ3",
+      "name": "Pakura",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3538
+    },
+    {
+      "id": "RS_VUxrj7Z",
+      "name": "Maki",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3756
+    },
+    {
+      "id": "J2ajRyFu1U",
+      "name": "Naruto Uzumaki Jr.",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4839
+    },
+    {
+      "id": "dcdWVN_agm",
+      "name": "Sasuke Uchiha Jr.",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3356
+    },
+    {
+      "id": "HbHbV4-NRc",
+      "name": "Sakura Haruno Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9720
+    },
+    {
+      "id": "3zv87M5kMe",
+      "name": "Kakashi Hatake Jr.",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5969
+    },
+    {
+      "id": "-dN9TIVzHW",
+      "name": "Hinata Hyuga Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 3236
+    },
+    {
+      "id": "Vh-rETUId_",
+      "name": "Shikamaru Nara Jr.",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5888
+    },
+    {
+      "id": "92C0WW5NXH",
+      "name": "Ino Yamanaka Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6355
+    },
+    {
+      "id": "oO3sjaPsRv",
+      "name": "Choji Akimichi Jr.",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9896
+    },
+    {
+      "id": "CvqvGfjO7k",
+      "name": "Rock Lee Jr.",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 6596
+    },
+    {
+      "id": "03b1nLqtNd",
+      "name": "Neji Hyuga Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 7585
+    },
+    {
+      "id": "lserttPqgi",
+      "name": "Tenten Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4237
+    },
+    {
+      "id": "t8t2suRutp",
+      "name": "Might Guy Jr.",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 9136
+    },
+    {
+      "id": "CV1QHa6lCi",
+      "name": "Gaara Jr.",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3424
+    },
+    {
+      "id": "G0cJKzpCqz",
+      "name": "Temari Jr.",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 5256
+    },
+    {
+      "id": "VneyhYYrKf",
+      "name": "Kankuro Jr.",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3552
+    },
+    {
+      "id": "FXPEPEElg_",
+      "name": "Jiraiya Jr.",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2954
+    },
+    {
+      "id": "pnOU7bZH2w",
+      "name": "Tsunade Jr.",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 2183
+    },
+    {
+      "id": "aK9yDYoGCZ",
+      "name": "Orochimaru Jr.",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1912
+    },
+    {
+      "id": "6HRFX1rzyV",
+      "name": "Itachi Uchiha Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4270
+    },
+    {
+      "id": "dQZoDP1OFr",
+      "name": "Kisame Hoshigaki Jr.",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 8269
+    },
+    {
+      "id": "gpBHzF_aI3",
+      "name": "Deidara Jr.",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9034
+    },
+    {
+      "id": "2OCGVjk3Uj",
+      "name": "Sasori Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 9882
+    },
+    {
+      "id": "bWdFL3cg-f",
+      "name": "Pain Jr.",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6096
+    },
+    {
+      "id": "_tZTyvCcpM",
+      "name": "Konan Jr.",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2191
+    },
+    {
+      "id": "k3Fc-POQp1",
+      "name": "Obito Uchiha Jr.",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2037
+    },
+    {
+      "id": "l9n-xPBgi3",
+      "name": "Madara Uchiha Jr.",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 8819
+    },
+    {
+      "id": "lDwZQuM1RM",
+      "name": "Hashirama Senju Jr.",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 3944
+    },
+    {
+      "id": "E-suruZT2C",
+      "name": "Tobirama Senju Jr.",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 3635
+    },
+    {
+      "id": "I-AuH1YPCJ",
+      "name": "Hiruzen Sarutobi Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 607
+    },
+    {
+      "id": "TyhrCUlk72",
+      "name": "Minato Namikaze Jr.",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 4700
+    },
+    {
+      "id": "IjUozX37e_",
+      "name": "Kushina Uzumaki Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 9612
+    },
+    {
+      "id": "mslJ32cwvM",
+      "name": "Asuma Sarutobi Jr.",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1621
+    },
+    {
+      "id": "L-w2i6Of2S",
+      "name": "Kurenai Yuhi Jr.",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 5036
+    },
+    {
+      "id": "x5ywsPO2j6",
+      "name": "Shino Aburame Jr.",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 3216
+    },
+    {
+      "id": "VqWQ6nixbZ",
+      "name": "Kiba Inuzuka Jr.",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 8480
+    },
+    {
+      "id": "fJfOQW-ttg",
+      "name": "Akamaru Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4295
+    },
+    {
+      "id": "7wf9NG50lr",
+      "name": "Iruka Umino Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2191
+    },
+    {
+      "id": "jJGoEL8DnT",
+      "name": "Anko Mitarashi Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 2652
+    },
+    {
+      "id": "RnLUei1u0A",
+      "name": "Yamato Jr.",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1150
+    },
+    {
+      "id": "--Lz41d2rd",
+      "name": "Sai Jr.",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 1913
+    },
+    {
+      "id": "Tina2fm0Cn",
+      "name": "Killer Bee Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8535
+    },
+    {
+      "id": "Cc_X_kgorm",
+      "name": "A (Raikage) Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 3985
+    },
+    {
+      "id": "wCIYPc1P4Z",
+      "name": "Mei Terumi Jr.",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1251
+    },
+    {
+      "id": "Gs0W3KjgGq",
+      "name": "Onoki Jr.",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7939
+    },
+    {
+      "id": "q6hX9y97MZ",
+      "name": "Danzo Shimura Jr.",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3195
+    },
+    {
+      "id": "V4sVTCKpmN",
+      "name": "Kabuto Yakushi Jr.",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 4638
+    },
+    {
+      "id": "4yt8VKmb7q",
+      "name": "Hidan Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1454
+    },
+    {
+      "id": "dIklSLAbEF",
+      "name": "Kakuzu Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 957
+    },
+    {
+      "id": "toQF4uWDF0",
+      "name": "Zetsu Jr.",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9398
+    },
+    {
+      "id": "SRhvioOmph",
+      "name": "Nagato Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 9279
+    },
+    {
+      "id": "UZ_kEUwvam",
+      "name": "Yahiko Jr.",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 2273
+    },
+    {
+      "id": "FFBj10MMmK",
+      "name": "Shisui Uchiha Jr.",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6199
+    },
+    {
+      "id": "4Q2UWcV2v5",
+      "name": "Izuna Uchiha Jr.",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 5165
+    },
+    {
+      "id": "7uGWLzdmTU",
+      "name": "Indra Otsutsuki Jr.",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 308
+    },
+    {
+      "id": "a_mb2bbj0I",
+      "name": "Ashura Otsutsuki Jr.",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1139
+    },
+    {
+      "id": "e_upAGJnfW",
+      "name": "Hagoromo Otsutsuki Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7288
+    },
+    {
+      "id": "xpHzhXisnM",
+      "name": "Kaguya Otsutsuki Jr.",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2440
+    },
+    {
+      "id": "Nb8Y9lf9BE",
+      "name": "Hamura Otsutsuki Jr.",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 5489
+    },
+    {
+      "id": "NoprRbO1Ih",
+      "name": "Toneri Otsutsuki Jr.",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1716
+    },
+    {
+      "id": "2rGsl2-Rdp",
+      "name": "Momoshiki Otsutsuki Jr.",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7835
+    },
+    {
+      "id": "ME8YUcONQN",
+      "name": "Kinshiki Otsutsuki Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2932
+    },
+    {
+      "id": "EwCgiGvVnN",
+      "name": "Boruto Uzumaki Jr.",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4517
+    },
+    {
+      "id": "pL2fL4pGC-",
+      "name": "Sarada Uchiha Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 3269
+    },
+    {
+      "id": "GkDXso8Jkg",
+      "name": "Mitsuki Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8667
+    },
+    {
+      "id": "yk_eYPTMOm",
+      "name": "Kawaki Jr.",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 3432
+    },
+    {
+      "id": "CVENwfoBoa",
+      "name": "Himawari Uzumaki Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4416
+    },
+    {
+      "id": "RBm9PxCINW",
+      "name": "Konohamaru Sarutobi Jr.",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 4632
+    },
+    {
+      "id": "6YDf0VOGq2",
+      "name": "Hanabi Hyuga Jr.",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7569
+    },
+    {
+      "id": "MTjyZPx1fz",
+      "name": "Metal Lee Jr.",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9319
+    },
+    {
+      "id": "nalU5w38LD",
+      "name": "Inojin Yamanaka Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9615
+    },
+    {
+      "id": "Bg7tIpFKls",
+      "name": "Shikadai Nara Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4087
+    },
+    {
+      "id": "L2jP_aMmvi",
+      "name": "Chocho Akimichi Jr.",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 8082
+    },
+    {
+      "id": "H0Uo162lPS",
+      "name": "Zabuza Momochi Jr.",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5366
+    },
+    {
+      "id": "_Eje-I5ZWx",
+      "name": "Haku Jr.",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 9135
+    },
+    {
+      "id": "KIlHpMT2hU",
+      "name": "Suigetsu Hozuki Jr.",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 233
+    },
+    {
+      "id": "ODdiHQKsaK",
+      "name": "Karin Uzumaki Jr.",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9428
+    },
+    {
+      "id": "EdGf0BZBPt",
+      "name": "Jugo Jr.",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 9953
+    },
+    {
+      "id": "R_pLp9hOir",
+      "name": "Tayuya Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9890
+    },
+    {
+      "id": "8O5twLTR9D",
+      "name": "Kidomaru Jr.",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3343
+    },
+    {
+      "id": "1XRajZCh9a",
+      "name": "Sakon Jr.",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2495
+    },
+    {
+      "id": "QgBmCMCc5Q",
+      "name": "Jirobo Jr.",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 7164
+    },
+    {
+      "id": "tjqQazMYJ0",
+      "name": "Kimimaro Jr.",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7806
+    },
+    {
+      "id": "1Z62g0eB_g",
+      "name": "Guren Jr.",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 5943
+    },
+    {
+      "id": "LlOeiJ973S",
+      "name": "Utakata Jr.",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 1091
+    },
+    {
+      "id": "cxQH-i0I5u",
+      "name": "Fu Jr.",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 5636
+    },
+    {
+      "id": "jG9bVtlnhK",
+      "name": "Han Jr.",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 7961
+    },
+    {
+      "id": "kQvT2ydfDW",
+      "name": "Roshi Jr.",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1016
+    },
+    {
+      "id": "UbiOd0p8ok",
+      "name": "Yagura Jr.",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 9239
+    },
+    {
+      "id": "p4NqzdyP0v",
+      "name": "Chiyo Jr.",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 1156
+    },
+    {
+      "id": "KaV9KQ6EwE",
+      "name": "Ebizo Jr.",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1733
+    },
+    {
+      "id": "HNoggFqt0Q",
+      "name": "Pakura Jr.",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 902
+    },
+    {
+      "id": "qEE-AwHxHO",
+      "name": "Maki Jr.",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9071
+    },
+    {
+      "id": "0H4jaTXDx-",
+      "name": "Naruto Uzumaki II",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1321
+    },
+    {
+      "id": "eZjQUXZaGy",
+      "name": "Sasuke Uchiha II",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 4023
+    },
+    {
+      "id": "hDseNxdkKN",
+      "name": "Sakura Haruno II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 2795
+    },
+    {
+      "id": "816WQiFjuA",
+      "name": "Kakashi Hatake II",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 7936
+    },
+    {
+      "id": "ctH0masv5Q",
+      "name": "Hinata Hyuga II",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 8001
+    },
+    {
+      "id": "XElqDxT6wh",
+      "name": "Shikamaru Nara II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 1370
+    },
+    {
+      "id": "06aZY3kevA",
+      "name": "Ino Yamanaka II",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 9533
+    },
+    {
+      "id": "WMJvAbA3jN",
+      "name": "Choji Akimichi II",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 9634
+    },
+    {
+      "id": "_wiWvssxk7",
+      "name": "Rock Lee II",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 3958
+    },
+    {
+      "id": "lPk1z-TeMx",
+      "name": "Neji Hyuga II",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 526
+    },
+    {
+      "id": "-KctiGVje2",
+      "name": "Tenten II",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 9693
+    },
+    {
+      "id": "QNqx2M5Pfq",
+      "name": "Might Guy II",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5454
+    },
+    {
+      "id": "FvCC6mGy9f",
+      "name": "Gaara II",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6892
+    },
+    {
+      "id": "zign93DqRq",
+      "name": "Temari II",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6332
+    },
+    {
+      "id": "B5EymX3GtD",
+      "name": "Kankuro II",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 478
+    },
+    {
+      "id": "9zfwJL2Pe-",
+      "name": "Jiraiya II",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5633
+    },
+    {
+      "id": "Q2pY7Cqlfr",
+      "name": "Tsunade II",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 5030
+    },
+    {
+      "id": "vrCkMzmOv4",
+      "name": "Orochimaru II",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5577
+    },
+    {
+      "id": "d4SnfIxX7h",
+      "name": "Itachi Uchiha II",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8219
+    },
+    {
+      "id": "2qjQsdoLK3",
+      "name": "Kisame Hoshigaki II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7249
+    },
+    {
+      "id": "urkRAlXT8N",
+      "name": "Deidara II",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 4847
+    },
+    {
+      "id": "ZhZ1yyIsvy",
+      "name": "Sasori II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 8194
+    },
+    {
+      "id": "PHNev6bZK-",
+      "name": "Pain II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 395
+    },
+    {
+      "id": "6vOIHVp8pD",
+      "name": "Konan II",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8614
+    },
+    {
+      "id": "viPPhxFL-k",
+      "name": "Obito Uchiha II",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7618
+    },
+    {
+      "id": "R81IkwF0gC",
+      "name": "Madara Uchiha II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 4382
+    },
+    {
+      "id": "1oQGD4d8gt",
+      "name": "Hashirama Senju II",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6893
+    },
+    {
+      "id": "5wbgvrkCqI",
+      "name": "Tobirama Senju II",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5573
+    },
+    {
+      "id": "nYHN_M5D8n",
+      "name": "Hiruzen Sarutobi II",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 7730
+    },
+    {
+      "id": "UGWy_li2DN",
+      "name": "Minato Namikaze II",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3645
+    },
+    {
+      "id": "iNV7cPR6-j",
+      "name": "Kushina Uzumaki II",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 2353
+    },
+    {
+      "id": "-YE3uKC9qc",
+      "name": "Asuma Sarutobi II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1673
+    },
+    {
+      "id": "sweoDA9glu",
+      "name": "Kurenai Yuhi II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 7474
+    },
+    {
+      "id": "GYt1eXPXBj",
+      "name": "Shino Aburame II",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5140
+    },
+    {
+      "id": "S0hAyJKr6i",
+      "name": "Kiba Inuzuka II",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 281
+    },
+    {
+      "id": "82KrlMzWV5",
+      "name": "Akamaru II",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3699
+    },
+    {
+      "id": "DTaJEqOlJj",
+      "name": "Iruka Umino II",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 8803
+    },
+    {
+      "id": "y-c4ea3fG0",
+      "name": "Anko Mitarashi II",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3721
+    },
+    {
+      "id": "T-CssyoNQG",
+      "name": "Yamato II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 6770
+    },
+    {
+      "id": "Luab7PCyH_",
+      "name": "Sai II",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6741
+    },
+    {
+      "id": "p-9KaEbCq7",
+      "name": "Killer Bee II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 9947
+    },
+    {
+      "id": "_fhqAyKjnE",
+      "name": "A (Raikage) II",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 3769
+    },
+    {
+      "id": "p6yIKqWZW3",
+      "name": "Mei Terumi II",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 9922
+    },
+    {
+      "id": "QV3em_LkdQ",
+      "name": "Onoki II",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 4794
+    },
+    {
+      "id": "9y8uXmItSb",
+      "name": "Danzo Shimura II",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2933
+    },
+    {
+      "id": "wHTY-oj9Lu",
+      "name": "Kabuto Yakushi II",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5948
+    },
+    {
+      "id": "Ev09PrfOve",
+      "name": "Hidan II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2038
+    },
+    {
+      "id": "5C1lvS1bCh",
+      "name": "Kakuzu II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 4416
+    },
+    {
+      "id": "-cB0-CAljQ",
+      "name": "Zetsu II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2583
+    },
+    {
+      "id": "bs3CCimlF9",
+      "name": "Nagato II",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3010
+    },
+    {
+      "id": "Dz643FVezc",
+      "name": "Yahiko II",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6995
+    },
+    {
+      "id": "FkvKDRZXbW",
+      "name": "Shisui Uchiha II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 4216
+    },
+    {
+      "id": "KVBHvovaBe",
+      "name": "Izuna Uchiha II",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 3645
+    },
+    {
+      "id": "9mmasOUExV",
+      "name": "Indra Otsutsuki II",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1431
+    },
+    {
+      "id": "5lrrsfZ1m8",
+      "name": "Ashura Otsutsuki II",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 3357
+    },
+    {
+      "id": "lpD4BGridJ",
+      "name": "Hagoromo Otsutsuki II",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3944
+    },
+    {
+      "id": "Exuf91UDf4",
+      "name": "Kaguya Otsutsuki II",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 3273
+    },
+    {
+      "id": "aM_M-8ABlM",
+      "name": "Hamura Otsutsuki II",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1117
+    },
+    {
+      "id": "2_nFThyV5I",
+      "name": "Toneri Otsutsuki II",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 9494
+    },
+    {
+      "id": "2c6iEiOCBL",
+      "name": "Momoshiki Otsutsuki II",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 7226
+    },
+    {
+      "id": "BCO2sJcgad",
+      "name": "Kinshiki Otsutsuki II",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 980
+    },
+    {
+      "id": "xL04SzZxxy",
+      "name": "Boruto Uzumaki II",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 2815
+    },
+    {
+      "id": "glGce5hiyN",
+      "name": "Sarada Uchiha II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1264
+    },
+    {
+      "id": "_msDQ3_FlK",
+      "name": "Mitsuki II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 5711
+    },
+    {
+      "id": "4ndOYNEuP5",
+      "name": "Kawaki II",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6882
+    },
+    {
+      "id": "80_G0qfhbO",
+      "name": "Himawari Uzumaki II",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7501
+    },
+    {
+      "id": "isa2BzkbiE",
+      "name": "Konohamaru Sarutobi II",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 5588
+    },
+    {
+      "id": "DZk4754fG-",
+      "name": "Hanabi Hyuga II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 244
+    },
+    {
+      "id": "0G5trlp-HM",
+      "name": "Metal Lee II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9698
+    },
+    {
+      "id": "kIZXP8lp2e",
+      "name": "Inojin Yamanaka II",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2848
+    },
+    {
+      "id": "gA2dkd6iNo",
+      "name": "Shikadai Nara II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 6722
+    },
+    {
+      "id": "qedLuD9lZy",
+      "name": "Chocho Akimichi II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 1074
+    },
+    {
+      "id": "2hLYpqUzLB",
+      "name": "Zabuza Momochi II",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 1934
+    },
+    {
+      "id": "pUUD_uJaT2",
+      "name": "Haku II",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 7740
+    },
+    {
+      "id": "WyPXtUz9a6",
+      "name": "Suigetsu Hozuki II",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9007
+    },
+    {
+      "id": "DDF1Shg4GB",
+      "name": "Karin Uzumaki II",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 5397
+    },
+    {
+      "id": "Y5q-XU2ogD",
+      "name": "Jugo II",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4339
+    },
+    {
+      "id": "vxzKxsnimJ",
+      "name": "Tayuya II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 7183
+    },
+    {
+      "id": "CakdznMikV",
+      "name": "Kidomaru II",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 877
+    },
+    {
+      "id": "ODxlKqvyNJ",
+      "name": "Sakon II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 8295
+    },
+    {
+      "id": "SoG8ByWffr",
+      "name": "Jirobo II",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 926
+    },
+    {
+      "id": "PCH5T5ZEBT",
+      "name": "Kimimaro II",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1222
+    },
+    {
+      "id": "5CFd1MKops",
+      "name": "Guren II",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2607
+    },
+    {
+      "id": "XDsttIYGmr",
+      "name": "Utakata II",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3985
+    },
+    {
+      "id": "pk4-gEz5aw",
+      "name": "Fu II",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 9232
+    },
+    {
+      "id": "vPiCPLK_QR",
+      "name": "Han II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1683
+    },
+    {
+      "id": "7dMSrcKVmB",
+      "name": "Roshi II",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 7846
+    },
+    {
+      "id": "3Vx-JbxQjR",
+      "name": "Yagura II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3906
+    },
+    {
+      "id": "WlPiu67TBh",
+      "name": "Chiyo II",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 572
+    },
+    {
+      "id": "pGTdSFm3dC",
+      "name": "Ebizo II",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 3598
+    },
+    {
+      "id": "01rW674nTk",
+      "name": "Pakura II",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 5796
+    },
+    {
+      "id": "7dmkHtPIqt",
+      "name": "Maki II",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2302
+    },
+    {
+      "id": "9d_Lk0pFDW",
+      "name": "Naruto Uzumaki III",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7140
+    },
+    {
+      "id": "-YYNFJltXh",
+      "name": "Sasuke Uchiha III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9471
+    },
+    {
+      "id": "ZGS-Dh1GBl",
+      "name": "Sakura Haruno III",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7581
+    },
+    {
+      "id": "oJJiQy2R9K",
+      "name": "Kakashi Hatake III",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 8658
+    },
+    {
+      "id": "rUZlnYohwM",
+      "name": "Hinata Hyuga III",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7820
+    },
+    {
+      "id": "18u3DgFkD4",
+      "name": "Shikamaru Nara III",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3612
+    },
+    {
+      "id": "j_MU6aidef",
+      "name": "Ino Yamanaka III",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7204
+    },
+    {
+      "id": "L8oapX2zWy",
+      "name": "Choji Akimichi III",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2257
+    },
+    {
+      "id": "bSnUM6XHT4",
+      "name": "Rock Lee III",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 156
+    },
+    {
+      "id": "fHq4Q0d7SF",
+      "name": "Neji Hyuga III",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 8930
+    },
+    {
+      "id": "6UM422v9mt",
+      "name": "Tenten III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6122
+    },
+    {
+      "id": "mjFu6eth2Z",
+      "name": "Might Guy III",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 695
+    },
+    {
+      "id": "0xeiZdzdo2",
+      "name": "Gaara III",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7856
+    },
+    {
+      "id": "ff8su1JGUa",
+      "name": "Temari III",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3753
+    },
+    {
+      "id": "GlZ18VietV",
+      "name": "Kankuro III",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6915
+    },
+    {
+      "id": "WbCUAZgkoo",
+      "name": "Jiraiya III",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 5322
+    },
+    {
+      "id": "rC6p5MnSVU",
+      "name": "Tsunade III",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6531
+    },
+    {
+      "id": "-tejP2E2l8",
+      "name": "Orochimaru III",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 874
+    },
+    {
+      "id": "T4UE_VCmWr",
+      "name": "Itachi Uchiha III",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5244
+    },
+    {
+      "id": "oDoMXUdTHs",
+      "name": "Kisame Hoshigaki III",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 7772
+    },
+    {
+      "id": "bvyIGal-vT",
+      "name": "Deidara III",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 3609
+    },
+    {
+      "id": "M876wfHzFe",
+      "name": "Sasori III",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6977
+    },
+    {
+      "id": "0G-gbEOyqV",
+      "name": "Pain III",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 6354
+    },
+    {
+      "id": "k1Txqv34td",
+      "name": "Konan III",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 9764
+    },
+    {
+      "id": "f5vxsPDcb7",
+      "name": "Obito Uchiha III",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 1644
+    },
+    {
+      "id": "t0nf95fev8",
+      "name": "Madara Uchiha III",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9040
+    },
+    {
+      "id": "xJJmbxj_2E",
+      "name": "Hashirama Senju III",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 1298
+    },
+    {
+      "id": "42z7V5SHM_",
+      "name": "Tobirama Senju III",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 235
+    },
+    {
+      "id": "RwXD9SU7rR",
+      "name": "Hiruzen Sarutobi III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9388
+    },
+    {
+      "id": "6w-pTzSIuN",
+      "name": "Minato Namikaze III",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 1479
+    },
+    {
+      "id": "acDn9HClOF",
+      "name": "Kushina Uzumaki III",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 4198
+    },
+    {
+      "id": "3NZB02qKGq",
+      "name": "Asuma Sarutobi III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6002
+    },
+    {
+      "id": "o1JFlwnUi7",
+      "name": "Kurenai Yuhi III",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3376
+    },
+    {
+      "id": "O57bXRhMyX",
+      "name": "Shino Aburame III",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 9068
+    },
+    {
+      "id": "h9pXKxjOLf",
+      "name": "Kiba Inuzuka III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9471
+    },
+    {
+      "id": "pvCsy2jmWr",
+      "name": "Akamaru III",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 1351
+    },
+    {
+      "id": "o2uhPfwg9B",
+      "name": "Iruka Umino III",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 6047
+    },
+    {
+      "id": "YCJCV3-twy",
+      "name": "Anko Mitarashi III",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 7512
+    },
+    {
+      "id": "PrGPdgDpIF",
+      "name": "Yamato III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2808
+    },
+    {
+      "id": "qc0Sj220pa",
+      "name": "Sai III",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 7988
+    },
+    {
+      "id": "NFnehz8ViW",
+      "name": "Killer Bee III",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4351
+    },
+    {
+      "id": "GWIiyu_iOZ",
+      "name": "A (Raikage) III",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4003
+    },
+    {
+      "id": "u4tEtgmZci",
+      "name": "Mei Terumi III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 5433
+    },
+    {
+      "id": "ltc5ayqkM6",
+      "name": "Onoki III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 7170
+    },
+    {
+      "id": "eFNMODR6MJ",
+      "name": "Danzo Shimura III",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 9393
+    },
+    {
+      "id": "bbKpQU1qXY",
+      "name": "Kabuto Yakushi III",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9650
+    },
+    {
+      "id": "f1lFBdWpEc",
+      "name": "Hidan III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 2806
+    },
+    {
+      "id": "Wb2ux8O-sq",
+      "name": "Kakuzu III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 7745
+    },
+    {
+      "id": "erCl1i-Mur",
+      "name": "Zetsu III",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1923
+    },
+    {
+      "id": "i-zwqrYwzo",
+      "name": "Nagato III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9089
+    },
+    {
+      "id": "IpXxQ_dyVK",
+      "name": "Yahiko III",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1987
+    },
+    {
+      "id": "Xf7o0F7ebR",
+      "name": "Shisui Uchiha III",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 1118
+    },
+    {
+      "id": "Dwe3u890w-",
+      "name": "Izuna Uchiha III",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 3684
+    },
+    {
+      "id": "_LPTcAUhAn",
+      "name": "Indra Otsutsuki III",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2639
+    },
+    {
+      "id": "oBWkPosrR5",
+      "name": "Ashura Otsutsuki III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8209
+    },
+    {
+      "id": "WYxDTqrzdX",
+      "name": "Hagoromo Otsutsuki III",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 9012
+    },
+    {
+      "id": "0uNfKfG-Yy",
+      "name": "Kaguya Otsutsuki III",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 8539
+    },
+    {
+      "id": "sdtHFlOQE-",
+      "name": "Hamura Otsutsuki III",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9782
+    },
+    {
+      "id": "qrskiUCP3c",
+      "name": "Toneri Otsutsuki III",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1197
+    },
+    {
+      "id": "a9pwY4b9_E",
+      "name": "Momoshiki Otsutsuki III",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2417
+    },
+    {
+      "id": "zSESkS0meW",
+      "name": "Kinshiki Otsutsuki III",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6868
+    },
+    {
+      "id": "mUWzrGRj0s",
+      "name": "Boruto Uzumaki III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8496
+    },
+    {
+      "id": "zqWChw2W8q",
+      "name": "Sarada Uchiha III",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 1469
+    },
+    {
+      "id": "R9BZc4mHFI",
+      "name": "Mitsuki III",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 7327
+    },
+    {
+      "id": "Ht4xBYPFjL",
+      "name": "Kawaki III",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 6265
+    },
+    {
+      "id": "SZHiJlGjF3",
+      "name": "Himawari Uzumaki III",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8251
+    },
+    {
+      "id": "PexqDFiC4A",
+      "name": "Konohamaru Sarutobi III",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 712
+    },
+    {
+      "id": "_TRNzNk4s6",
+      "name": "Hanabi Hyuga III",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5623
+    },
+    {
+      "id": "nP-tcT0haN",
+      "name": "Metal Lee III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 5516
+    },
+    {
+      "id": "C34Yiqevth",
+      "name": "Inojin Yamanaka III",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1036
+    },
+    {
+      "id": "sm8Qyv1Oba",
+      "name": "Shikadai Nara III",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9825
+    },
+    {
+      "id": "ojQ_rLSVrM",
+      "name": "Chocho Akimichi III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2031
+    },
+    {
+      "id": "XXRpF45lxh",
+      "name": "Zabuza Momochi III",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 2348
+    },
+    {
+      "id": "srHvD5lrrp",
+      "name": "Haku III",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 2290
+    },
+    {
+      "id": "HK2F2DjXuZ",
+      "name": "Suigetsu Hozuki III",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3804
+    },
+    {
+      "id": "5rOKRLYSOT",
+      "name": "Karin Uzumaki III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 7405
+    },
+    {
+      "id": "rk6my_u9W2",
+      "name": "Jugo III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4506
+    },
+    {
+      "id": "Fdn4mKWhci",
+      "name": "Tayuya III",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9939
+    },
+    {
+      "id": "DqHFAtnCoE",
+      "name": "Kidomaru III",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 353
+    },
+    {
+      "id": "uxnBB6IpYj",
+      "name": "Sakon III",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6043
+    },
+    {
+      "id": "TxTHiFdQyW",
+      "name": "Jirobo III",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7724
+    },
+    {
+      "id": "VV1EyIWb96",
+      "name": "Kimimaro III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6927
+    },
+    {
+      "id": "DfAe7AikVy",
+      "name": "Guren III",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5857
+    },
+    {
+      "id": "mUPAq0URE9",
+      "name": "Utakata III",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 625
+    },
+    {
+      "id": "4bXpACvmcx",
+      "name": "Fu III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8277
+    },
+    {
+      "id": "MR99Rm1HrY",
+      "name": "Han III",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2643
+    },
+    {
+      "id": "XWOE7QzUvk",
+      "name": "Roshi III",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 6901
+    },
+    {
+      "id": "rhdPmhZD19",
+      "name": "Yagura III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 2284
+    },
+    {
+      "id": "Bv-Mx8wMBj",
+      "name": "Chiyo III",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1700
+    },
+    {
+      "id": "mwsBqLC5gn",
+      "name": "Ebizo III",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 2177
+    },
+    {
+      "id": "gqED5aP7NO",
+      "name": "Pakura III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5654
+    },
+    {
+      "id": "S-jS2ps4gv",
+      "name": "Maki III",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 3970
+    },
+    {
+      "id": "JzuSEdObuC",
+      "name": "Naruto Uzumaki Clone",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 393
+    },
+    {
+      "id": "nD4PlzLtG-",
+      "name": "Sasuke Uchiha Clone",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 4555
+    },
+    {
+      "id": "Gn3fPweQwi",
+      "name": "Sakura Haruno Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3157
+    },
+    {
+      "id": "IB8yQwI9JF",
+      "name": "Kakashi Hatake Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 277
+    },
+    {
+      "id": "6DiNi_zDB_",
+      "name": "Hinata Hyuga Clone",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 2080
+    },
+    {
+      "id": "IO_tNu4E7E",
+      "name": "Shikamaru Nara Clone",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 2528
+    },
+    {
+      "id": "ikzzF-fJSv",
+      "name": "Ino Yamanaka Clone",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4663
+    },
+    {
+      "id": "Hn9nAe5XOk",
+      "name": "Choji Akimichi Clone",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 6141
+    },
+    {
+      "id": "vryPRAy6R3",
+      "name": "Rock Lee Clone",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2005
+    },
+    {
+      "id": "r2aKirNLoz",
+      "name": "Neji Hyuga Clone",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 3694
+    },
+    {
+      "id": "6zeTD830MS",
+      "name": "Tenten Clone",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2731
+    },
+    {
+      "id": "rRuSTpTyzN",
+      "name": "Might Guy Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4096
+    },
+    {
+      "id": "1htxdf_P7Z",
+      "name": "Gaara Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 9923
+    },
+    {
+      "id": "Gvocyxyd4t",
+      "name": "Temari Clone",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 8320
+    },
+    {
+      "id": "6itpCoG-yN",
+      "name": "Kankuro Clone",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4784
+    },
+    {
+      "id": "zDsemlt6Ov",
+      "name": "Jiraiya Clone",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 7445
+    },
+    {
+      "id": "qlugLR8ziP",
+      "name": "Tsunade Clone",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 3377
+    },
+    {
+      "id": "GDIYBLer6q",
+      "name": "Orochimaru Clone",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1023
+    },
+    {
+      "id": "_2_bBa3qz_",
+      "name": "Itachi Uchiha Clone",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1365
+    },
+    {
+      "id": "7NEmrmftIg",
+      "name": "Kisame Hoshigaki Clone",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 6521
+    },
+    {
+      "id": "dxYcUAhMP2",
+      "name": "Deidara Clone",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6863
+    },
+    {
+      "id": "VYo8PItAtI",
+      "name": "Sasori Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2809
+    },
+    {
+      "id": "OMgSV2Kiut",
+      "name": "Pain Clone",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 305
+    },
+    {
+      "id": "i_Md04g6Cs",
+      "name": "Konan Clone",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1257
+    },
+    {
+      "id": "rGUxwImnFn",
+      "name": "Obito Uchiha Clone",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6796
+    },
+    {
+      "id": "AaXnhmOGLt",
+      "name": "Madara Uchiha Clone",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6467
+    },
+    {
+      "id": "n2xX0SQ74m",
+      "name": "Hashirama Senju Clone",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6192
+    },
+    {
+      "id": "aDgMS6WZH1",
+      "name": "Tobirama Senju Clone",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7726
+    },
+    {
+      "id": "Yz8uR7DUP1",
+      "name": "Hiruzen Sarutobi Clone",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 285
+    },
+    {
+      "id": "BI-5QiMhvL",
+      "name": "Minato Namikaze Clone",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 7347
+    },
+    {
+      "id": "nRwBfwh70U",
+      "name": "Kushina Uzumaki Clone",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 8252
+    },
+    {
+      "id": "w8E3qF2tB6",
+      "name": "Asuma Sarutobi Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3605
+    },
+    {
+      "id": "fdCutaZKaW",
+      "name": "Kurenai Yuhi Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 5093
+    },
+    {
+      "id": "exNdgzK3MB",
+      "name": "Shino Aburame Clone",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 268
+    },
+    {
+      "id": "04D_2hCDBi",
+      "name": "Kiba Inuzuka Clone",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 6531
+    },
+    {
+      "id": "Vo9NgPXkYW",
+      "name": "Akamaru Clone",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 684
+    },
+    {
+      "id": "cbYWlY3Gs1",
+      "name": "Iruka Umino Clone",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 7487
+    },
+    {
+      "id": "lKqrNOHSPh",
+      "name": "Anko Mitarashi Clone",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9637
+    },
+    {
+      "id": "1hA56XoZ-O",
+      "name": "Yamato Clone",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 9256
+    },
+    {
+      "id": "HSU5VttrRT",
+      "name": "Sai Clone",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8577
+    },
+    {
+      "id": "2mTBLcH2NT",
+      "name": "Killer Bee Clone",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6027
+    },
+    {
+      "id": "hA0URPuXZ-",
+      "name": "A (Raikage) Clone",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3640
+    },
+    {
+      "id": "EMmAAMA76M",
+      "name": "Mei Terumi Clone",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 351
+    },
+    {
+      "id": "0W6iCJbHTd",
+      "name": "Onoki Clone",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9595
+    },
+    {
+      "id": "8-NlgUte0e",
+      "name": "Danzo Shimura Clone",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8308
+    },
+    {
+      "id": "dn65wqXtpw",
+      "name": "Kabuto Yakushi Clone",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 9796
+    },
+    {
+      "id": "XtutkqcIRn",
+      "name": "Hidan Clone",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4916
+    },
+    {
+      "id": "9qIOOPbVRM",
+      "name": "Kakuzu Clone",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 5741
+    },
+    {
+      "id": "VAcXFKjAqP",
+      "name": "Zetsu Clone",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4192
+    },
+    {
+      "id": "NbStaaNlZM",
+      "name": "Nagato Clone",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2561
+    },
+    {
+      "id": "cL-yQFNp75",
+      "name": "Yahiko Clone",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 9195
+    },
+    {
+      "id": "8Vh6mb6cSE",
+      "name": "Shisui Uchiha Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4939
+    },
+    {
+      "id": "E5OrRi1tIB",
+      "name": "Izuna Uchiha Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 482
+    },
+    {
+      "id": "cq4Y78mxk_",
+      "name": "Indra Otsutsuki Clone",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 398
+    },
+    {
+      "id": "lhB1IxiOcT",
+      "name": "Ashura Otsutsuki Clone",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 7950
+    },
+    {
+      "id": "PTFvYahbZT",
+      "name": "Hagoromo Otsutsuki Clone",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 7018
+    },
+    {
+      "id": "jgxAmOqyXg",
+      "name": "Kaguya Otsutsuki Clone",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 7715
+    },
+    {
+      "id": "TeaAX8r_X_",
+      "name": "Hamura Otsutsuki Clone",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 421
+    },
+    {
+      "id": "GMXWAfaiDJ",
+      "name": "Toneri Otsutsuki Clone",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8426
+    },
+    {
+      "id": "QaMhjGXqCd",
+      "name": "Momoshiki Otsutsuki Clone",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 9275
+    },
+    {
+      "id": "B6z-Fq4AMV",
+      "name": "Kinshiki Otsutsuki Clone",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 378
+    },
+    {
+      "id": "JhjG5k6iCK",
+      "name": "Boruto Uzumaki Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 6647
+    },
+    {
+      "id": "3ZSbvtCV-Q",
+      "name": "Sarada Uchiha Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 8227
+    },
+    {
+      "id": "QOA_yxgiEB",
+      "name": "Mitsuki Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1349
+    },
+    {
+      "id": "FLbUGOLEpC",
+      "name": "Kawaki Clone",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 4594
+    },
+    {
+      "id": "DoeJ7g9lCl",
+      "name": "Himawari Uzumaki Clone",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 4464
+    },
+    {
+      "id": "UTtXoq-FyG",
+      "name": "Konohamaru Sarutobi Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 8499
+    },
+    {
+      "id": "OY6JSzev4n",
+      "name": "Hanabi Hyuga Clone",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4029
+    },
+    {
+      "id": "zTMwhPg7f3",
+      "name": "Metal Lee Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 804
+    },
+    {
+      "id": "1ux9joik0T",
+      "name": "Inojin Yamanaka Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8379
+    },
+    {
+      "id": "fDjL9t6lGE",
+      "name": "Shikadai Nara Clone",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 614
+    },
+    {
+      "id": "hzNiVdLEv1",
+      "name": "Chocho Akimichi Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 601
+    },
+    {
+      "id": "a17cyeUHMR",
+      "name": "Zabuza Momochi Clone",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3948
+    },
+    {
+      "id": "1jISY5Tqov",
+      "name": "Haku Clone",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 6829
+    },
+    {
+      "id": "rMRgwAE4bp",
+      "name": "Suigetsu Hozuki Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1579
+    },
+    {
+      "id": "ltG0t27sJi",
+      "name": "Karin Uzumaki Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 779
+    },
+    {
+      "id": "FQQp6I6g3f",
+      "name": "Jugo Clone",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8249
+    },
+    {
+      "id": "zNGhVWDSjM",
+      "name": "Tayuya Clone",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5763
+    },
+    {
+      "id": "-EUtWKIwTO",
+      "name": "Kidomaru Clone",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 1159
+    },
+    {
+      "id": "ZU9d6wzF7a",
+      "name": "Sakon Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8476
+    },
+    {
+      "id": "DzoQkzdZzf",
+      "name": "Jirobo Clone",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5073
+    },
+    {
+      "id": "dkpwm5v-gk",
+      "name": "Kimimaro Clone",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4758
+    },
+    {
+      "id": "eQOxuzXn4q",
+      "name": "Guren Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 5080
+    },
+    {
+      "id": "p9UOeCX6oU",
+      "name": "Utakata Clone",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2604
+    },
+    {
+      "id": "UwyE_xEgkP",
+      "name": "Fu Clone",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3015
+    },
+    {
+      "id": "GmyO8WGl96",
+      "name": "Han Clone",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 605
+    },
+    {
+      "id": "WjPnRH_wrm",
+      "name": "Roshi Clone",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1611
+    },
+    {
+      "id": "CYHQlK7rDZ",
+      "name": "Yagura Clone",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4838
+    },
+    {
+      "id": "t91QZN1QBA",
+      "name": "Chiyo Clone",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 9455
+    },
+    {
+      "id": "v_jcCRGKyV",
+      "name": "Ebizo Clone",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4046
+    },
+    {
+      "id": "Q1yP3P6BRc",
+      "name": "Pakura Clone",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 174
+    },
+    {
+      "id": "ebs1mW8yC_",
+      "name": "Maki Clone",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 269
+    },
+    {
+      "id": "FuAEwutIiM",
+      "name": "Naruto Uzumaki Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9687
+    },
+    {
+      "id": "pMf0geeI1c",
+      "name": "Sasuke Uchiha Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 6844
+    },
+    {
+      "id": "NWUewiG4dH",
+      "name": "Sakura Haruno Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 1541
+    },
+    {
+      "id": "pfEBOLEWyd",
+      "name": "Kakashi Hatake Shadow",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1275
+    },
+    {
+      "id": "TVb9X7VIvP",
+      "name": "Hinata Hyuga Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 7974
+    },
+    {
+      "id": "YYJMjc6ruw",
+      "name": "Shikamaru Nara Shadow",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 5671
+    },
+    {
+      "id": "rOTpgQjZXz",
+      "name": "Ino Yamanaka Shadow",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6855
+    },
+    {
+      "id": "8uedkg12Bq",
+      "name": "Choji Akimichi Shadow",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6495
+    },
+    {
+      "id": "lDp-7jS4bG",
+      "name": "Rock Lee Shadow",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9864
+    },
+    {
+      "id": "KFC92-ezFJ",
+      "name": "Neji Hyuga Shadow",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 6903
+    },
+    {
+      "id": "IVvmdLNgJv",
+      "name": "Tenten Shadow",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9458
+    },
+    {
+      "id": "Uf-5Ff_Y9A",
+      "name": "Might Guy Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2909
+    },
+    {
+      "id": "hwhooay72D",
+      "name": "Gaara Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4661
+    },
+    {
+      "id": "HreysHwDWK",
+      "name": "Temari Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 5502
+    },
+    {
+      "id": "TK0ZyDDBeF",
+      "name": "Kankuro Shadow",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 1183
+    },
+    {
+      "id": "zC4YwbNThk",
+      "name": "Jiraiya Shadow",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 1359
+    },
+    {
+      "id": "yx74-p31wB",
+      "name": "Tsunade Shadow",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 4367
+    },
+    {
+      "id": "AVvpLq2Gk3",
+      "name": "Orochimaru Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4068
+    },
+    {
+      "id": "UicuWbMoS9",
+      "name": "Itachi Uchiha Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2829
+    },
+    {
+      "id": "MFpWugEj_e",
+      "name": "Kisame Hoshigaki Shadow",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 342
+    },
+    {
+      "id": "Et9zXSs6Zh",
+      "name": "Deidara Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 990
+    },
+    {
+      "id": "edec4wEcKy",
+      "name": "Sasori Shadow",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 2008
+    },
+    {
+      "id": "NzRQZdZ-pm",
+      "name": "Pain Shadow",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 1432
+    },
+    {
+      "id": "Qmsyuj1TiQ",
+      "name": "Konan Shadow",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3649
+    },
+    {
+      "id": "NbXv5xE0j8",
+      "name": "Obito Uchiha Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7871
+    },
+    {
+      "id": "qUnz4lF0gn",
+      "name": "Madara Uchiha Shadow",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 303
+    },
+    {
+      "id": "rPavCI6S1N",
+      "name": "Hashirama Senju Shadow",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 1626
+    },
+    {
+      "id": "gIymjJ3lSE",
+      "name": "Tobirama Senju Shadow",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4048
+    },
+    {
+      "id": "iL82A-2ii5",
+      "name": "Hiruzen Sarutobi Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7393
+    },
+    {
+      "id": "y7T_ZFP4sg",
+      "name": "Minato Namikaze Shadow",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 7321
+    },
+    {
+      "id": "lejiwsYGts",
+      "name": "Kushina Uzumaki Shadow",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 3982
+    },
+    {
+      "id": "mnTKOFrES-",
+      "name": "Asuma Sarutobi Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3160
+    },
+    {
+      "id": "-WI12WW9TP",
+      "name": "Kurenai Yuhi Shadow",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 4530
+    },
+    {
+      "id": "YUOFznkv_c",
+      "name": "Shino Aburame Shadow",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 1641
+    },
+    {
+      "id": "nWuBJvQRy-",
+      "name": "Kiba Inuzuka Shadow",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7858
+    },
+    {
+      "id": "u3w7aDHq0I",
+      "name": "Akamaru Shadow",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 179
+    },
+    {
+      "id": "2urx45T-26",
+      "name": "Iruka Umino Shadow",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 8232
+    },
+    {
+      "id": "hacuVo0T19",
+      "name": "Anko Mitarashi Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7355
+    },
+    {
+      "id": "vRSBHgbto4",
+      "name": "Yamato Shadow",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3758
+    },
+    {
+      "id": "VEMu6cqvm7",
+      "name": "Sai Shadow",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 9069
+    },
+    {
+      "id": "OfnAUyxaP5",
+      "name": "Killer Bee Shadow",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 3004
+    },
+    {
+      "id": "hhukT6wxVN",
+      "name": "A (Raikage) Shadow",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 7483
+    },
+    {
+      "id": "nL8q_kjVEK",
+      "name": "Mei Terumi Shadow",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 6552
+    },
+    {
+      "id": "YVsrCinS-I",
+      "name": "Onoki Shadow",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 6724
+    },
+    {
+      "id": "D0xkKgrz7l",
+      "name": "Danzo Shimura Shadow",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 300
+    },
+    {
+      "id": "Af29U9pXKJ",
+      "name": "Kabuto Yakushi Shadow",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 1431
+    },
+    {
+      "id": "e6GyTX-H6N",
+      "name": "Hidan Shadow",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 4526
+    },
+    {
+      "id": "o6Ahk7oEq6",
+      "name": "Kakuzu Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4462
+    },
+    {
+      "id": "xzWZDBGF7i",
+      "name": "Zetsu Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4885
+    },
+    {
+      "id": "1tOOinqwDy",
+      "name": "Nagato Shadow",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 5934
+    },
+    {
+      "id": "vxQnn9DQVF",
+      "name": "Yahiko Shadow",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 7440
+    },
+    {
+      "id": "MywxigWANp",
+      "name": "Shisui Uchiha Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9401
+    },
+    {
+      "id": "hSYdwxYb_z",
+      "name": "Izuna Uchiha Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 2888
+    },
+    {
+      "id": "EoN18bBNRd",
+      "name": "Indra Otsutsuki Shadow",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6048
+    },
+    {
+      "id": "6b91KTqQTM",
+      "name": "Ashura Otsutsuki Shadow",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3090
+    },
+    {
+      "id": "mKu2Iy7aTl",
+      "name": "Hagoromo Otsutsuki Shadow",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5648
+    },
+    {
+      "id": "_1YkdcAeBh",
+      "name": "Kaguya Otsutsuki Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 1089
+    },
+    {
+      "id": "uVaDRtDOCa",
+      "name": "Hamura Otsutsuki Shadow",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 2629
+    },
+    {
+      "id": "c7DExNER2y",
+      "name": "Toneri Otsutsuki Shadow",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7046
+    },
+    {
+      "id": "3Hek79KqjI",
+      "name": "Momoshiki Otsutsuki Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 6951
+    },
+    {
+      "id": "_2elTO-Zsl",
+      "name": "Kinshiki Otsutsuki Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7735
+    },
+    {
+      "id": "_SLa-ALv6W",
+      "name": "Boruto Uzumaki Shadow",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 5930
+    },
+    {
+      "id": "CTzb4Sh36I",
+      "name": "Sarada Uchiha Shadow",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5690
+    },
+    {
+      "id": "rarez1VaX1",
+      "name": "Mitsuki Shadow",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1741
+    },
+    {
+      "id": "GRR-Krd_gx",
+      "name": "Kawaki Shadow",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1867
+    },
+    {
+      "id": "xu8fLSLPfO",
+      "name": "Himawari Uzumaki Shadow",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 1413
+    },
+    {
+      "id": "zrtxrSvEW2",
+      "name": "Konohamaru Sarutobi Shadow",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9997
+    },
+    {
+      "id": "PRiJTuVvk_",
+      "name": "Hanabi Hyuga Shadow",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 637
+    },
+    {
+      "id": "bkGcTgRLJ_",
+      "name": "Metal Lee Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 2731
+    },
+    {
+      "id": "Wc-iESB02A",
+      "name": "Inojin Yamanaka Shadow",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 3061
+    },
+    {
+      "id": "wE3w-Po2Hm",
+      "name": "Shikadai Nara Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 6383
+    },
+    {
+      "id": "lMoQCIylXJ",
+      "name": "Chocho Akimichi Shadow",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3682
+    },
+    {
+      "id": "tszxQGmFI4",
+      "name": "Zabuza Momochi Shadow",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 3819
+    },
+    {
+      "id": "pZnRNZDZOR",
+      "name": "Haku Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2229
+    },
+    {
+      "id": "nTUOFi9xdo",
+      "name": "Suigetsu Hozuki Shadow",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1661
+    },
+    {
+      "id": "guFtGU4FA_",
+      "name": "Karin Uzumaki Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 2328
+    },
+    {
+      "id": "tk7wmIiipl",
+      "name": "Jugo Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8451
+    },
+    {
+      "id": "JYOK9__QPW",
+      "name": "Tayuya Shadow",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 7634
+    },
+    {
+      "id": "FxpRghbeVm",
+      "name": "Kidomaru Shadow",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 8962
+    },
+    {
+      "id": "5zb_zK-OKO",
+      "name": "Sakon Shadow",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7206
+    },
+    {
+      "id": "MpcypAbSK9",
+      "name": "Jirobo Shadow",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1381
+    },
+    {
+      "id": "VE1ZtWSm6T",
+      "name": "Kimimaro Shadow",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7100
+    },
+    {
+      "id": "cpUAx-V0uS",
+      "name": "Guren Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 736
+    },
+    {
+      "id": "dCbdG4GdKj",
+      "name": "Utakata Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 6663
+    },
+    {
+      "id": "NK-SDRPhW4",
+      "name": "Fu Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 6947
+    },
+    {
+      "id": "HCmZAQ2QzT",
+      "name": "Han Shadow",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1817
+    },
+    {
+      "id": "PYoR9xuKwC",
+      "name": "Roshi Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4366
+    },
+    {
+      "id": "t8_2wY1MVX",
+      "name": "Yagura Shadow",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 9822
+    },
+    {
+      "id": "G7WzPrixAQ",
+      "name": "Chiyo Shadow",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8683
+    },
+    {
+      "id": "0cQfNclXiZ",
+      "name": "Ebizo Shadow",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 7679
+    },
+    {
+      "id": "buMWKvR4R-",
+      "name": "Pakura Shadow",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 6320
+    },
+    {
+      "id": "hDCLf7_mK2",
+      "name": "Maki Shadow",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4271
+    },
+    {
+      "id": "hSm2uKCVAK",
+      "name": "Naruto Uzumaki Elder",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3514
+    },
+    {
+      "id": "6VZ931K_hf",
+      "name": "Sasuke Uchiha Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4767
+    },
+    {
+      "id": "UXAuNss9KX",
+      "name": "Sakura Haruno Elder",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8360
+    },
+    {
+      "id": "rEqGYnigfm",
+      "name": "Kakashi Hatake Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 8068
+    },
+    {
+      "id": "fBR_DzXdGv",
+      "name": "Hinata Hyuga Elder",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 348
+    },
+    {
+      "id": "4aysphLr4N",
+      "name": "Shikamaru Nara Elder",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 6714
+    },
+    {
+      "id": "6EZSFd9TUy",
+      "name": "Ino Yamanaka Elder",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1821
+    },
+    {
+      "id": "1EBwudFxkg",
+      "name": "Choji Akimichi Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3167
+    },
+    {
+      "id": "KAqjWwHEPW",
+      "name": "Rock Lee Elder",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 7962
+    },
+    {
+      "id": "FOaHQAXA7z",
+      "name": "Neji Hyuga Elder",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5429
+    },
+    {
+      "id": "HiSVyN8A04",
+      "name": "Tenten Elder",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 4801
+    },
+    {
+      "id": "KsHJLZlqLr",
+      "name": "Might Guy Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 2116
+    },
+    {
+      "id": "02mhAc2qRA",
+      "name": "Gaara Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5398
+    },
+    {
+      "id": "E_fAQpVUz_",
+      "name": "Temari Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7701
+    },
+    {
+      "id": "xgl-MclDE9",
+      "name": "Kankuro Elder",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2683
+    },
+    {
+      "id": "MyITAYLk4P",
+      "name": "Jiraiya Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 9103
+    },
+    {
+      "id": "UvY_mgz9_p",
+      "name": "Tsunade Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 1121
+    },
+    {
+      "id": "at_9uG8VA0",
+      "name": "Orochimaru Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3454
+    },
+    {
+      "id": "KKBUyRc1As",
+      "name": "Itachi Uchiha Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1186
+    },
+    {
+      "id": "zi-8Mbang1",
+      "name": "Kisame Hoshigaki Elder",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1395
+    },
+    {
+      "id": "o-V4nJDwLr",
+      "name": "Deidara Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1214
+    },
+    {
+      "id": "QWlh_7K-GB",
+      "name": "Sasori Elder",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 5812
+    },
+    {
+      "id": "fV_Z4ILe6T",
+      "name": "Pain Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 5831
+    },
+    {
+      "id": "iWpJwNJkYk",
+      "name": "Konan Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5103
+    },
+    {
+      "id": "A4d5hIh-je",
+      "name": "Obito Uchiha Elder",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 6906
+    },
+    {
+      "id": "1DcnE8m8M9",
+      "name": "Madara Uchiha Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 9321
+    },
+    {
+      "id": "tbsTMoQDlP",
+      "name": "Hashirama Senju Elder",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 4155
+    },
+    {
+      "id": "8iHqo49Eb7",
+      "name": "Tobirama Senju Elder",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1568
+    },
+    {
+      "id": "5kuWJBYmbB",
+      "name": "Hiruzen Sarutobi Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 233
+    },
+    {
+      "id": "qOtBr-1XQ4",
+      "name": "Minato Namikaze Elder",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3998
+    },
+    {
+      "id": "kMYX3OiIOT",
+      "name": "Kushina Uzumaki Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 8067
+    },
+    {
+      "id": "bxWIEIkZcb",
+      "name": "Asuma Sarutobi Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 9220
+    },
+    {
+      "id": "B6NSbK25sS",
+      "name": "Kurenai Yuhi Elder",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6073
+    },
+    {
+      "id": "lMaE7vBMX5",
+      "name": "Shino Aburame Elder",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 9610
+    },
+    {
+      "id": "ccJCkfqciQ",
+      "name": "Kiba Inuzuka Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3420
+    },
+    {
+      "id": "Meb2c6ZBUx",
+      "name": "Akamaru Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 4703
+    },
+    {
+      "id": "QbzckmAEap",
+      "name": "Iruka Umino Elder",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 3688
+    },
+    {
+      "id": "g3GEtwSle1",
+      "name": "Anko Mitarashi Elder",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 164
+    },
+    {
+      "id": "e7ysHTYJOe",
+      "name": "Yamato Elder",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6018
+    },
+    {
+      "id": "p2PoRJJi3h",
+      "name": "Sai Elder",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 5377
+    },
+    {
+      "id": "9vuhYjvTn4",
+      "name": "Killer Bee Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 4474
+    },
+    {
+      "id": "CPXg-xQoeh",
+      "name": "A (Raikage) Elder",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 265
+    },
+    {
+      "id": "94JB3xCw36",
+      "name": "Mei Terumi Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1199
+    },
+    {
+      "id": "n8BXoQArOa",
+      "name": "Onoki Elder",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 4907
+    },
+    {
+      "id": "tnZM-Rd1cM",
+      "name": "Danzo Shimura Elder",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 3087
+    },
+    {
+      "id": "QtDNzKyR94",
+      "name": "Kabuto Yakushi Elder",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 3027
+    },
+    {
+      "id": "_v0-PKjxzo",
+      "name": "Hidan Elder",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2702
+    },
+    {
+      "id": "bplb-nPXB1",
+      "name": "Kakuzu Elder",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 1213
+    },
+    {
+      "id": "dI_tWLGCZh",
+      "name": "Zetsu Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7509
+    },
+    {
+      "id": "MJ6VrjTS6N",
+      "name": "Nagato Elder",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9573
+    },
+    {
+      "id": "zCgoLFlcBL",
+      "name": "Yahiko Elder",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 1428
+    },
+    {
+      "id": "dvxDCjFjuW",
+      "name": "Shisui Uchiha Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 6970
+    },
+    {
+      "id": "GhgWueB05k",
+      "name": "Izuna Uchiha Elder",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2916
+    },
+    {
+      "id": "aGj5366sow",
+      "name": "Indra Otsutsuki Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7245
+    },
+    {
+      "id": "4kwUevZIw4",
+      "name": "Ashura Otsutsuki Elder",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 2645
+    },
+    {
+      "id": "nuBm3eAcUA",
+      "name": "Hagoromo Otsutsuki Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 1989
+    },
+    {
+      "id": "iiOgzxSgpv",
+      "name": "Kaguya Otsutsuki Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3999
+    },
+    {
+      "id": "1JvT4St2Mq",
+      "name": "Hamura Otsutsuki Elder",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3369
+    },
+    {
+      "id": "2rb9t6iqEd",
+      "name": "Toneri Otsutsuki Elder",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3075
+    },
+    {
+      "id": "C5vDw8mIrv",
+      "name": "Momoshiki Otsutsuki Elder",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3141
+    },
+    {
+      "id": "uel7VDL0aC",
+      "name": "Kinshiki Otsutsuki Elder",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 4026
+    },
+    {
+      "id": "7mPbams0-r",
+      "name": "Boruto Uzumaki Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7820
+    },
+    {
+      "id": "9npKa22rqU",
+      "name": "Sarada Uchiha Elder",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 4302
+    },
+    {
+      "id": "y1-AZRKETB",
+      "name": "Mitsuki Elder",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 4773
+    },
+    {
+      "id": "Y98z0UCIaR",
+      "name": "Kawaki Elder",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4124
+    },
+    {
+      "id": "S9S5IYIvro",
+      "name": "Himawari Uzumaki Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 6658
+    },
+    {
+      "id": "sJyLt9Gv8j",
+      "name": "Konohamaru Sarutobi Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 8426
+    },
+    {
+      "id": "1V9SVOIvjU",
+      "name": "Hanabi Hyuga Elder",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1753
+    },
+    {
+      "id": "nilZxdknVj",
+      "name": "Metal Lee Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7884
+    },
+    {
+      "id": "JqEvX1Nv3e",
+      "name": "Inojin Yamanaka Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 1718
+    },
+    {
+      "id": "aQqGaxUaQG",
+      "name": "Shikadai Nara Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 5134
+    },
+    {
+      "id": "XI3s3aZVv3",
+      "name": "Chocho Akimichi Elder",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 4759
+    },
+    {
+      "id": "QPpKdWGqhH",
+      "name": "Zabuza Momochi Elder",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 719
+    },
+    {
+      "id": "sE30Xzc6xb",
+      "name": "Haku Elder",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2477
+    },
+    {
+      "id": "7EYqrnL0nf",
+      "name": "Suigetsu Hozuki Elder",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5228
+    },
+    {
+      "id": "YIr5ZDTN9t",
+      "name": "Karin Uzumaki Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 4726
+    },
+    {
+      "id": "nFrG4DfPAB",
+      "name": "Jugo Elder",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1458
+    },
+    {
+      "id": "HPtIOH1N2s",
+      "name": "Tayuya Elder",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 4093
+    },
+    {
+      "id": "6RPgkSFxm3",
+      "name": "Kidomaru Elder",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 4348
+    },
+    {
+      "id": "P7OZoSUzkr",
+      "name": "Sakon Elder",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9749
+    },
+    {
+      "id": "ck0YvVy_BD",
+      "name": "Jirobo Elder",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9764
+    },
+    {
+      "id": "O8IV4aMcy8",
+      "name": "Kimimaro Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 1633
+    },
+    {
+      "id": "2QRACmkS8f",
+      "name": "Guren Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8266
+    },
+    {
+      "id": "rZDueEgMXY",
+      "name": "Utakata Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6040
+    },
+    {
+      "id": "xodyXi9GbA",
+      "name": "Fu Elder",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 8503
+    },
+    {
+      "id": "wzm7BNxXTX",
+      "name": "Han Elder",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1898
+    },
+    {
+      "id": "jJmznjGA-g",
+      "name": "Roshi Elder",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8458
+    },
+    {
+      "id": "08THUdKftI",
+      "name": "Yagura Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 8978
+    },
+    {
+      "id": "vltcUJ3Blo",
+      "name": "Chiyo Elder",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6601
+    },
+    {
+      "id": "cedbYv5Qz7",
+      "name": "Ebizo Elder",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5820
+    },
+    {
+      "id": "zmy5xRPe3b",
+      "name": "Pakura Elder",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7515
+    },
+    {
+      "id": "HRAEnFymvx",
+      "name": "Maki Elder",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 789
+    },
+    {
+      "id": "KjKtQhzlJt",
+      "name": "Naruto Uzumaki Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 1125
+    },
+    {
+      "id": "SSD4FJICnD",
+      "name": "Sasuke Uchiha Young",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4386
+    },
+    {
+      "id": "i18tkc9Ax6",
+      "name": "Sakura Haruno Young",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 250
+    },
+    {
+      "id": "7AM10-GxDw",
+      "name": "Kakashi Hatake Young",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1231
+    },
+    {
+      "id": "uSl_zlNC_n",
+      "name": "Hinata Hyuga Young",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 9320
+    },
+    {
+      "id": "NSpZxWw-U3",
+      "name": "Shikamaru Nara Young",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 7056
+    },
+    {
+      "id": "solap8jizE",
+      "name": "Ino Yamanaka Young",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 6186
+    },
+    {
+      "id": "RYOR9cJWaT",
+      "name": "Choji Akimichi Young",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4738
+    },
+    {
+      "id": "cGJezLOLVm",
+      "name": "Rock Lee Young",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9216
+    },
+    {
+      "id": "cyQi75rBpf",
+      "name": "Neji Hyuga Young",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4123
+    },
+    {
+      "id": "IR4h0bDKa_",
+      "name": "Tenten Young",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8084
+    },
+    {
+      "id": "m8DiigFXpG",
+      "name": "Might Guy Young",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6561
+    },
+    {
+      "id": "JXmF-HsXhi",
+      "name": "Gaara Young",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 779
+    },
+    {
+      "id": "qwp7bFjJvk",
+      "name": "Temari Young",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3033
+    },
+    {
+      "id": "-5bidQiqWB",
+      "name": "Kankuro Young",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 693
+    },
+    {
+      "id": "aSUkA_DMCI",
+      "name": "Jiraiya Young",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 3751
+    },
+    {
+      "id": "_WY-1j1rmg",
+      "name": "Tsunade Young",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4341
+    },
+    {
+      "id": "m-MpSkqVJq",
+      "name": "Orochimaru Young",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 6582
+    },
+    {
+      "id": "j1dJLxdeFN",
+      "name": "Itachi Uchiha Young",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 2557
+    },
+    {
+      "id": "YkMDKrz7tw",
+      "name": "Kisame Hoshigaki Young",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 9972
+    },
+    {
+      "id": "vkk_Cvno7N",
+      "name": "Deidara Young",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 1778
+    },
+    {
+      "id": "KSvFJ617-p",
+      "name": "Sasori Young",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 7662
+    },
+    {
+      "id": "CXJl_TN1Cn",
+      "name": "Pain Young",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9322
+    },
+    {
+      "id": "gXeGw-iAds",
+      "name": "Konan Young",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6122
+    },
+    {
+      "id": "Z2bP9ELHV8",
+      "name": "Obito Uchiha Young",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 4608
+    },
+    {
+      "id": "iXA7LAESr7",
+      "name": "Madara Uchiha Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3100
+    },
+    {
+      "id": "xoEk-UBrhR",
+      "name": "Hashirama Senju Young",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8495
+    },
+    {
+      "id": "ftvJTrRGQl",
+      "name": "Tobirama Senju Young",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 9674
+    },
+    {
+      "id": "lqR4lSSZPQ",
+      "name": "Hiruzen Sarutobi Young",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5078
+    },
+    {
+      "id": "ydzGCJPWsE",
+      "name": "Minato Namikaze Young",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 7345
+    },
+    {
+      "id": "YwRYY6W6NU",
+      "name": "Kushina Uzumaki Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 4112
+    },
+    {
+      "id": "o1c1UJ2zHX",
+      "name": "Asuma Sarutobi Young",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 715
+    },
+    {
+      "id": "iwuc9NZzRe",
+      "name": "Kurenai Yuhi Young",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8586
+    },
+    {
+      "id": "QwbM0mtGJQ",
+      "name": "Shino Aburame Young",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8716
+    },
+    {
+      "id": "c7hyMSn206",
+      "name": "Kiba Inuzuka Young",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6597
+    },
+    {
+      "id": "EQ9UvbyYXq",
+      "name": "Akamaru Young",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 270
+    },
+    {
+      "id": "VDmD7Ndjik",
+      "name": "Iruka Umino Young",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 5533
+    },
+    {
+      "id": "0fQhygyaZJ",
+      "name": "Anko Mitarashi Young",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 9996
+    },
+    {
+      "id": "mQkZbNX97C",
+      "name": "Yamato Young",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 522
+    },
+    {
+      "id": "3sG88_YaQe",
+      "name": "Sai Young",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6665
+    },
+    {
+      "id": "h5Wmy5Ns1D",
+      "name": "Killer Bee Young",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 5309
+    },
+    {
+      "id": "ppmspu5d-O",
+      "name": "A (Raikage) Young",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4335
+    },
+    {
+      "id": "U6Fb8YHGm9",
+      "name": "Mei Terumi Young",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 9307
+    },
+    {
+      "id": "xdrCfodQ5f",
+      "name": "Onoki Young",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 6344
+    },
+    {
+      "id": "WJWdW6vj_H",
+      "name": "Danzo Shimura Young",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3704
+    },
+    {
+      "id": "9Iz4CDEU-I",
+      "name": "Kabuto Yakushi Young",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 9662
+    },
+    {
+      "id": "UnP2lVKiWq",
+      "name": "Hidan Young",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1308
+    },
+    {
+      "id": "urg60uqdhF",
+      "name": "Kakuzu Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 5049
+    },
+    {
+      "id": "OpHmnDmWUX",
+      "name": "Zetsu Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 858
+    },
+    {
+      "id": "pLbM1qis8Y",
+      "name": "Nagato Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7979
+    },
+    {
+      "id": "suv0BNAFVs",
+      "name": "Yahiko Young",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 4047
+    },
+    {
+      "id": "NK-sHl7h3U",
+      "name": "Shisui Uchiha Young",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 4914
+    },
+    {
+      "id": "wGFi-8W0n_",
+      "name": "Izuna Uchiha Young",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 7716
+    },
+    {
+      "id": "ChTV1zcPEs",
+      "name": "Indra Otsutsuki Young",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 9362
+    },
+    {
+      "id": "w--KW4kn-A",
+      "name": "Ashura Otsutsuki Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 4289
+    },
+    {
+      "id": "upDnYMPL57",
+      "name": "Hagoromo Otsutsuki Young",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 8175
+    },
+    {
+      "id": "hb0bg-ex_4",
+      "name": "Kaguya Otsutsuki Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 7745
+    },
+    {
+      "id": "mQYifq-u2b",
+      "name": "Hamura Otsutsuki Young",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 9793
+    },
+    {
+      "id": "x8A3aDsdFg",
+      "name": "Toneri Otsutsuki Young",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7380
+    },
+    {
+      "id": "0FBqmIVYbN",
+      "name": "Momoshiki Otsutsuki Young",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 6396
+    },
+    {
+      "id": "QArdih7t94",
+      "name": "Kinshiki Otsutsuki Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3341
+    },
+    {
+      "id": "0v880UG855",
+      "name": "Boruto Uzumaki Young",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 9387
+    },
+    {
+      "id": "nMuo1i9s48",
+      "name": "Sarada Uchiha Young",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5066
+    },
+    {
+      "id": "RlXGolRZEt",
+      "name": "Mitsuki Young",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5513
+    },
+    {
+      "id": "QxSoRx_jkW",
+      "name": "Kawaki Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9757
+    },
+    {
+      "id": "6daAfP-bft",
+      "name": "Himawari Uzumaki Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 4337
+    },
+    {
+      "id": "xYAJoogrJb",
+      "name": "Konohamaru Sarutobi Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 692
+    },
+    {
+      "id": "k3dbL4IwVQ",
+      "name": "Hanabi Hyuga Young",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 3997
+    },
+    {
+      "id": "P3SLWAgHjL",
+      "name": "Metal Lee Young",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 7945
+    },
+    {
+      "id": "hhUug5IYDq",
+      "name": "Inojin Yamanaka Young",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 479
+    },
+    {
+      "id": "H7F_EVjoZ8",
+      "name": "Shikadai Nara Young",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 3227
+    },
+    {
+      "id": "Ox5CR-gmc6",
+      "name": "Chocho Akimichi Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 7405
+    },
+    {
+      "id": "Pw0QcsXrjW",
+      "name": "Zabuza Momochi Young",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 3496
+    },
+    {
+      "id": "oF6afdROvs",
+      "name": "Haku Young",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 5423
+    },
+    {
+      "id": "k4W4_UDWvf",
+      "name": "Suigetsu Hozuki Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2385
+    },
+    {
+      "id": "wYUtLS9AXb",
+      "name": "Karin Uzumaki Young",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 7091
+    },
+    {
+      "id": "8J6w3fPauC",
+      "name": "Jugo Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 4057
+    },
+    {
+      "id": "OJkvADEC5M",
+      "name": "Tayuya Young",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 7466
+    },
+    {
+      "id": "-VzqXrfrhA",
+      "name": "Kidomaru Young",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8736
+    },
+    {
+      "id": "pBI2OTaG5l",
+      "name": "Sakon Young",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 5973
+    },
+    {
+      "id": "fYNSL-W5mL",
+      "name": "Jirobo Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 828
+    },
+    {
+      "id": "rhA0tBtSBi",
+      "name": "Kimimaro Young",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3135
+    },
+    {
+      "id": "iGrAHIwWc4",
+      "name": "Guren Young",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5197
+    },
+    {
+      "id": "AsWfVMtoH0",
+      "name": "Utakata Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7248
+    },
+    {
+      "id": "EVURKH5EKK",
+      "name": "Fu Young",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 5635
+    },
+    {
+      "id": "QHJjXUlhyr",
+      "name": "Han Young",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 4510
+    },
+    {
+      "id": "usyCNavdC3",
+      "name": "Roshi Young",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8683
+    },
+    {
+      "id": "7Z6gVgoacm",
+      "name": "Yagura Young",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 4385
+    },
+    {
+      "id": "FPXsZ5VLK5",
+      "name": "Chiyo Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 2256
+    },
+    {
+      "id": "ZbuqkQTTy3",
+      "name": "Ebizo Young",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6575
+    },
+    {
+      "id": "vSnJlI_2A1",
+      "name": "Pakura Young",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5898
+    },
+    {
+      "id": "S-R1fin9rM",
+      "name": "Maki Young",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9321
+    },
+    {
+      "id": "h1y-MHGhn1",
+      "name": "Naruto Uzumaki Sage",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5173
+    },
+    {
+      "id": "is5TmbUsFI",
+      "name": "Sasuke Uchiha Sage",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 8946
+    },
+    {
+      "id": "MpaW4eUDgG",
+      "name": "Sakura Haruno Sage",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 575
+    },
+    {
+      "id": "HhNsUAPmzN",
+      "name": "Kakashi Hatake Sage",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 6721
+    },
+    {
+      "id": "CrmUuVfFJE",
+      "name": "Hinata Hyuga Sage",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 9337
+    },
+    {
+      "id": "v8sEgSinfw",
+      "name": "Shikamaru Nara Sage",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 2334
+    },
+    {
+      "id": "LCQ01qFI6a",
+      "name": "Ino Yamanaka Sage",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 1412
+    },
+    {
+      "id": "omCv00GTqp",
+      "name": "Choji Akimichi Sage",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1701
+    },
+    {
+      "id": "e1afwrLNIZ",
+      "name": "Rock Lee Sage",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 1309
+    },
+    {
+      "id": "QUIb8keK6d",
+      "name": "Neji Hyuga Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5867
+    },
+    {
+      "id": "tRZOTWwfB9",
+      "name": "Tenten Sage",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8749
+    },
+    {
+      "id": "WGHS-qyW1F",
+      "name": "Might Guy Sage",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 1713
+    },
+    {
+      "id": "wQjeARIZz4",
+      "name": "Gaara Sage",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7037
+    },
+    {
+      "id": "4OnVKB_uEM",
+      "name": "Temari Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8031
+    },
+    {
+      "id": "ecye3OnB9a",
+      "name": "Kankuro Sage",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5151
+    },
+    {
+      "id": "sRGo42WxhX",
+      "name": "Jiraiya Sage",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 3324
+    },
+    {
+      "id": "fCPdum1wG8",
+      "name": "Tsunade Sage",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1876
+    },
+    {
+      "id": "VuyaB__LLv",
+      "name": "Orochimaru Sage",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 5222
+    },
+    {
+      "id": "qAHHY0KNAO",
+      "name": "Itachi Uchiha Sage",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6032
+    },
+    {
+      "id": "iM_M6U8ZTJ",
+      "name": "Kisame Hoshigaki Sage",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 313
+    },
+    {
+      "id": "39Uw5A-BBv",
+      "name": "Deidara Sage",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 4702
+    },
+    {
+      "id": "mo2dhqjEEo",
+      "name": "Sasori Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4551
+    },
+    {
+      "id": "vyomaItK5m",
+      "name": "Pain Sage",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4484
+    },
+    {
+      "id": "tlk6kU2fiS",
+      "name": "Konan Sage",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2049
+    },
+    {
+      "id": "ETXdFg3laG",
+      "name": "Obito Uchiha Sage",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 3386
+    },
+    {
+      "id": "Xq7fvJCgrf",
+      "name": "Madara Uchiha Sage",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 8565
+    },
+    {
+      "id": "izg3k7KPdN",
+      "name": "Hashirama Senju Sage",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 2313
+    },
+    {
+      "id": "IsdqyGIATa",
+      "name": "Tobirama Senju Sage",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1399
+    },
+    {
+      "id": "nkWa3qArCN",
+      "name": "Hiruzen Sarutobi Sage",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5309
+    },
+    {
+      "id": "nF6F429d77",
+      "name": "Minato Namikaze Sage",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1129
+    },
+    {
+      "id": "P5yUuj7sjx",
+      "name": "Kushina Uzumaki Sage",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 7680
+    },
+    {
+      "id": "5Zir7y4Ck0",
+      "name": "Asuma Sarutobi Sage",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 4543
+    },
+    {
+      "id": "1lRzFsfjOu",
+      "name": "Kurenai Yuhi Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5256
+    },
+    {
+      "id": "aAYqZ4H3Hu",
+      "name": "Shino Aburame Sage",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5005
+    },
+    {
+      "id": "egFOZq0CK1",
+      "name": "Kiba Inuzuka Sage",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 9808
+    },
+    {
+      "id": "2LDUEMke76",
+      "name": "Akamaru Sage",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3865
+    },
+    {
+      "id": "tjHyGgxeRO",
+      "name": "Iruka Umino Sage",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 7587
+    },
+    {
+      "id": "2qj-yl9XY4",
+      "name": "Anko Mitarashi Sage",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9556
+    },
+    {
+      "id": "rPeB2UQvnn",
+      "name": "Yamato Sage",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4563
+    },
+    {
+      "id": "SvPHhK28jH",
+      "name": "Sai Sage",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3914
+    },
+    {
+      "id": "Uc9FGihMuc",
+      "name": "Killer Bee Sage",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 2983
+    },
+    {
+      "id": "SrgTC2BBlr",
+      "name": "A (Raikage) Sage",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1575
+    },
+    {
+      "id": "jvsUYbenjS",
+      "name": "Mei Terumi Sage",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 352
+    },
+    {
+      "id": "32LpSVtZjj",
+      "name": "Onoki Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8809
+    },
+    {
+      "id": "5gDfp7388z",
+      "name": "Danzo Shimura Sage",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 4583
+    },
+    {
+      "id": "oTypWuA7MC",
+      "name": "Kabuto Yakushi Sage",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 5854
+    },
+    {
+      "id": "lGwI0OCPE4",
+      "name": "Hidan Sage",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 1781
+    },
+    {
+      "id": "yjSBLcD4r_",
+      "name": "Kakuzu Sage",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2025
+    },
+    {
+      "id": "tGyR9X9F2d",
+      "name": "Zetsu Sage",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 9426
+    },
+    {
+      "id": "7I5MUMjyIt",
+      "name": "Nagato Sage",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 2758
+    },
+    {
+      "id": "MMOweNxfvu",
+      "name": "Yahiko Sage",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 2248
+    },
+    {
+      "id": "_pBSd9mZM9",
+      "name": "Shisui Uchiha Sage",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4742
+    },
+    {
+      "id": "fDSUxtX80w",
+      "name": "Izuna Uchiha Sage",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1451
+    },
+    {
+      "id": "aLDoxIcYY1",
+      "name": "Indra Otsutsuki Sage",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 8779
+    },
+    {
+      "id": "ESzyLUTh0f",
+      "name": "Ashura Otsutsuki Sage",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6512
+    },
+    {
+      "id": "9fn-TciwRM",
+      "name": "Hagoromo Otsutsuki Sage",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4879
+    },
+    {
+      "id": "OGxAllJO9X",
+      "name": "Kaguya Otsutsuki Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 3144
+    },
+    {
+      "id": "cjUgKx9jxQ",
+      "name": "Hamura Otsutsuki Sage",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1792
+    },
+    {
+      "id": "tw3-oXvZzP",
+      "name": "Toneri Otsutsuki Sage",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 8631
+    },
+    {
+      "id": "XiR_DeusZI",
+      "name": "Momoshiki Otsutsuki Sage",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8100
+    },
+    {
+      "id": "kZiFEmgAKR",
+      "name": "Kinshiki Otsutsuki Sage",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8301
+    },
+    {
+      "id": "ekTl-et6r8",
+      "name": "Boruto Uzumaki Sage",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1017
+    },
+    {
+      "id": "XMbAnZvGXf",
+      "name": "Sarada Uchiha Sage",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 8191
+    },
+    {
+      "id": "BervA5SyBe",
+      "name": "Mitsuki Sage",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 8903
+    },
+    {
+      "id": "HaKVsOde0Z",
+      "name": "Kawaki Sage",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3134
+    },
+    {
+      "id": "CByKrejN3s",
+      "name": "Himawari Uzumaki Sage",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1442
+    },
+    {
+      "id": "_i0rgCOPxI",
+      "name": "Konohamaru Sarutobi Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7931
+    },
+    {
+      "id": "Rxgf_d5XLO",
+      "name": "Hanabi Hyuga Sage",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5962
+    },
+    {
+      "id": "f86nQW0i8k",
+      "name": "Metal Lee Sage",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2208
+    },
+    {
+      "id": "78EUnxVFJM",
+      "name": "Inojin Yamanaka Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7908
+    },
+    {
+      "id": "27WfX4AXZw",
+      "name": "Shikadai Nara Sage",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1226
+    },
+    {
+      "id": "Ymk0mrYHqp",
+      "name": "Chocho Akimichi Sage",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 3400
+    },
+    {
+      "id": "YJ8b-j8I0i",
+      "name": "Zabuza Momochi Sage",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 7295
+    },
+    {
+      "id": "hDxMZPB6Lk",
+      "name": "Haku Sage",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4891
+    },
+    {
+      "id": "g2Iz4j23oo",
+      "name": "Suigetsu Hozuki Sage",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 6733
+    },
+    {
+      "id": "c2moOBSHAT",
+      "name": "Karin Uzumaki Sage",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6666
+    },
+    {
+      "id": "XrbTWA09BT",
+      "name": "Jugo Sage",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7637
+    },
+    {
+      "id": "3hf7ktTceG",
+      "name": "Tayuya Sage",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 1652
+    },
+    {
+      "id": "0vG2lPRymS",
+      "name": "Kidomaru Sage",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 5071
+    },
+    {
+      "id": "QtT-YMv06x",
+      "name": "Sakon Sage",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6137
+    },
+    {
+      "id": "rzjY5Lnv8E",
+      "name": "Jirobo Sage",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 8340
+    },
+    {
+      "id": "mmNOgn8dHM",
+      "name": "Kimimaro Sage",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3442
+    },
+    {
+      "id": "XCpJvdUpZm",
+      "name": "Guren Sage",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 2249
+    },
+    {
+      "id": "7fcqGkVTSv",
+      "name": "Utakata Sage",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9117
+    },
+    {
+      "id": "OpFbIx9bIk",
+      "name": "Fu Sage",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 6899
+    },
+    {
+      "id": "HUcrZCuzAL",
+      "name": "Han Sage",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1525
+    },
+    {
+      "id": "H3HyNfGWdM",
+      "name": "Roshi Sage",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3001
+    },
+    {
+      "id": "SNGrr7AtaS",
+      "name": "Yagura Sage",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3229
+    },
+    {
+      "id": "piQ6LFn036",
+      "name": "Chiyo Sage",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6633
+    },
+    {
+      "id": "2EPiwZWpbC",
+      "name": "Ebizo Sage",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 7196
+    },
+    {
+      "id": "mVZ7yOjGKj",
+      "name": "Pakura Sage",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2072
+    },
+    {
+      "id": "hlE5zCdAyB",
+      "name": "Maki Sage",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3267
+    },
+    {
+      "id": "nQcP_tVc-v",
+      "name": "Naruto Uzumaki Warrior",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 195
+    },
+    {
+      "id": "-7wlB3EhgM",
+      "name": "Sasuke Uchiha Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5413
+    },
+    {
+      "id": "XQCDyAOeaK",
+      "name": "Sakura Haruno Warrior",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1026
+    },
+    {
+      "id": "DTllk-g7ZT",
+      "name": "Kakashi Hatake Warrior",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3275
+    },
+    {
+      "id": "6Mqm_gwI2y",
+      "name": "Hinata Hyuga Warrior",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5682
+    },
+    {
+      "id": "GbF8xC6Abx",
+      "name": "Shikamaru Nara Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7914
+    },
+    {
+      "id": "HN8ETzkPQQ",
+      "name": "Ino Yamanaka Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 2060
+    },
+    {
+      "id": "C3siQ_2uvr",
+      "name": "Choji Akimichi Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4120
+    },
+    {
+      "id": "FwXSev2sJ9",
+      "name": "Rock Lee Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5664
+    },
+    {
+      "id": "bv2LKf5Ond",
+      "name": "Neji Hyuga Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5956
+    },
+    {
+      "id": "PUhg5WrXSn",
+      "name": "Tenten Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 3999
+    },
+    {
+      "id": "Bl6dm_SbXE",
+      "name": "Might Guy Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3137
+    },
+    {
+      "id": "bYDFbxj4ra",
+      "name": "Gaara Warrior",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 703
+    },
+    {
+      "id": "OTfRuwkjui",
+      "name": "Temari Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5003
+    },
+    {
+      "id": "nxiABG5hoY",
+      "name": "Kankuro Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3527
+    },
+    {
+      "id": "4BZSh3zq2j",
+      "name": "Jiraiya Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 9550
+    },
+    {
+      "id": "o9v22XldCu",
+      "name": "Tsunade Warrior",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6651
+    },
+    {
+      "id": "Gm26MQxe3p",
+      "name": "Orochimaru Warrior",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 532
+    },
+    {
+      "id": "cYzyy6mnov",
+      "name": "Itachi Uchiha Warrior",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 470
+    },
+    {
+      "id": "6Pmdu7nlR5",
+      "name": "Kisame Hoshigaki Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3784
+    },
+    {
+      "id": "YQaUTJjLqb",
+      "name": "Deidara Warrior",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2668
+    },
+    {
+      "id": "xTnUp5WZJG",
+      "name": "Sasori Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 3258
+    },
+    {
+      "id": "0GK97mhV1t",
+      "name": "Pain Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 2155
+    },
+    {
+      "id": "hJr2JcOLUC",
+      "name": "Konan Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 8976
+    },
+    {
+      "id": "-xcqGM6zWo",
+      "name": "Obito Uchiha Warrior",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4359
+    },
+    {
+      "id": "wO6OY5PnOF",
+      "name": "Madara Uchiha Warrior",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 6158
+    },
+    {
+      "id": "lvdOrt-JEC",
+      "name": "Hashirama Senju Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 9387
+    },
+    {
+      "id": "y3Etl1Ehuw",
+      "name": "Tobirama Senju Warrior",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6050
+    },
+    {
+      "id": "6W0AEWqRAw",
+      "name": "Hiruzen Sarutobi Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 2451
+    },
+    {
+      "id": "M1RV3T8sPc",
+      "name": "Minato Namikaze Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4438
+    },
+    {
+      "id": "Vhu_DntHkk",
+      "name": "Kushina Uzumaki Warrior",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5022
+    },
+    {
+      "id": "gXV3IQPI8Z",
+      "name": "Asuma Sarutobi Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 3471
+    },
+    {
+      "id": "TEYpTLfnyw",
+      "name": "Kurenai Yuhi Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 5088
+    },
+    {
+      "id": "EliDCW5fgf",
+      "name": "Shino Aburame Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7476
+    },
+    {
+      "id": "-oB2tRCQ5k",
+      "name": "Kiba Inuzuka Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 980
+    },
+    {
+      "id": "soQGOdd1Y_",
+      "name": "Akamaru Warrior",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 6099
+    },
+    {
+      "id": "nniOzRzcVa",
+      "name": "Iruka Umino Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5211
+    },
+    {
+      "id": "hSKtRAIp-j",
+      "name": "Anko Mitarashi Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1170
+    },
+    {
+      "id": "3H3kh5Xmqz",
+      "name": "Yamato Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7663
+    },
+    {
+      "id": "4IIYAKZqCK",
+      "name": "Sai Warrior",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2402
+    },
+    {
+      "id": "2uuTAmhIBg",
+      "name": "Killer Bee Warrior",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 9412
+    },
+    {
+      "id": "044O_Qih93",
+      "name": "A (Raikage) Warrior",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 7529
+    },
+    {
+      "id": "Jz3kg-M30D",
+      "name": "Mei Terumi Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5970
+    },
+    {
+      "id": "7-rzyyWFia",
+      "name": "Onoki Warrior",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 5748
+    },
+    {
+      "id": "brjDFQURz_",
+      "name": "Danzo Shimura Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 1385
+    },
+    {
+      "id": "sE5uEsXULt",
+      "name": "Kabuto Yakushi Warrior",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5156
+    },
+    {
+      "id": "fqR6boVmHF",
+      "name": "Hidan Warrior",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2775
+    },
+    {
+      "id": "Oox6E5GmAH",
+      "name": "Kakuzu Warrior",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7789
+    },
+    {
+      "id": "VCVRclJgeA",
+      "name": "Zetsu Warrior",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4808
+    },
+    {
+      "id": "yaYCb_jlR2",
+      "name": "Nagato Warrior",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 580
+    },
+    {
+      "id": "5WBdssfAYg",
+      "name": "Yahiko Warrior",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3823
+    },
+    {
+      "id": "9xI6LNnCgw",
+      "name": "Shisui Uchiha Warrior",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2827
+    },
+    {
+      "id": "43a0vFt-YJ",
+      "name": "Izuna Uchiha Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 5379
+    },
+    {
+      "id": "pmYefFihVU",
+      "name": "Indra Otsutsuki Warrior",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 121
+    },
+    {
+      "id": "H2Wotg-hfc",
+      "name": "Ashura Otsutsuki Warrior",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 1428
+    },
+    {
+      "id": "ehEjKEALIG",
+      "name": "Hagoromo Otsutsuki Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4147
+    },
+    {
+      "id": "XmCrQJK6z9",
+      "name": "Kaguya Otsutsuki Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5331
+    },
+    {
+      "id": "UAnCvzpyJm",
+      "name": "Hamura Otsutsuki Warrior",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 290
+    },
+    {
+      "id": "CnWi_4VCJa",
+      "name": "Toneri Otsutsuki Warrior",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7028
+    },
+    {
+      "id": "QvCki3V7G7",
+      "name": "Momoshiki Otsutsuki Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 3037
+    },
+    {
+      "id": "OiUGWCwpA7",
+      "name": "Kinshiki Otsutsuki Warrior",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 9515
+    },
+    {
+      "id": "6Ol_Wi_wdv",
+      "name": "Boruto Uzumaki Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5077
+    },
+    {
+      "id": "PW7EOUImW6",
+      "name": "Sarada Uchiha Warrior",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8840
+    },
+    {
+      "id": "9NF9N5Ztf3",
+      "name": "Mitsuki Warrior",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6215
+    },
+    {
+      "id": "grtpKd066k",
+      "name": "Kawaki Warrior",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 4629
+    },
+    {
+      "id": "m9dPMslUZK",
+      "name": "Himawari Uzumaki Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6167
+    },
+    {
+      "id": "lSIYXT9ZOj",
+      "name": "Konohamaru Sarutobi Warrior",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3412
+    },
+    {
+      "id": "eELyomm4gf",
+      "name": "Hanabi Hyuga Warrior",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 5686
+    },
+    {
+      "id": "Rnn4i5FjQE",
+      "name": "Metal Lee Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1720
+    },
+    {
+      "id": "GZfAvWvSlO",
+      "name": "Inojin Yamanaka Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 4470
+    },
+    {
+      "id": "mZPc70igIH",
+      "name": "Shikadai Nara Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 1410
+    },
+    {
+      "id": "9E0htk-pfV",
+      "name": "Chocho Akimichi Warrior",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 9290
+    },
+    {
+      "id": "NptJ2sQ4mD",
+      "name": "Zabuza Momochi Warrior",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 2909
+    },
+    {
+      "id": "7DK2OkY6i2",
+      "name": "Haku Warrior",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 5928
+    },
+    {
+      "id": "KCg4D3-q-v",
+      "name": "Suigetsu Hozuki Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6013
+    },
+    {
+      "id": "jLn8lMAhUI",
+      "name": "Karin Uzumaki Warrior",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 2061
+    },
+    {
+      "id": "WN_yDfgptt",
+      "name": "Jugo Warrior",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 464
+    },
+    {
+      "id": "D9GePME14N",
+      "name": "Tayuya Warrior",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 2628
+    },
+    {
+      "id": "o7UhbrmiU2",
+      "name": "Kidomaru Warrior",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 5965
+    },
+    {
+      "id": "PLcwmT91fM",
+      "name": "Sakon Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7415
+    },
+    {
+      "id": "iZEBAyulEq",
+      "name": "Jirobo Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 8541
+    },
+    {
+      "id": "1IfCTijIjG",
+      "name": "Kimimaro Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 812
+    },
+    {
+      "id": "n1qprum1qI",
+      "name": "Guren Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 3284
+    },
+    {
+      "id": "6ecnX9Jqls",
+      "name": "Utakata Warrior",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9377
+    },
+    {
+      "id": "jfIOF415P2",
+      "name": "Fu Warrior",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5901
+    },
+    {
+      "id": "iJWbg6dywh",
+      "name": "Han Warrior",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 4593
+    },
+    {
+      "id": "QoOW3TyCVx",
+      "name": "Roshi Warrior",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 3693
+    },
+    {
+      "id": "6C9Lg0KQfn",
+      "name": "Yagura Warrior",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1348
+    },
+    {
+      "id": "bZAxXNzMTU",
+      "name": "Chiyo Warrior",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3653
+    },
+    {
+      "id": "Wm0rSuev1C",
+      "name": "Ebizo Warrior",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 4325
+    },
+    {
+      "id": "-mowL-0uqF",
+      "name": "Pakura Warrior",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6876
+    },
+    {
+      "id": "1fvgd8NCaw",
+      "name": "Maki Warrior",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3547
+    },
+    {
+      "id": "4t5Zz73OoY",
+      "name": "Naruto Uzumaki Master",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3549
+    },
+    {
+      "id": "OX_HeIpr5h",
+      "name": "Sasuke Uchiha Master",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1598
+    },
+    {
+      "id": "EnRvUBjIZv",
+      "name": "Sakura Haruno Master",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5101
+    },
+    {
+      "id": "cIa33oknjk",
+      "name": "Kakashi Hatake Master",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6689
+    },
+    {
+      "id": "C5osMca1b5",
+      "name": "Hinata Hyuga Master",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 7061
+    },
+    {
+      "id": "0PtzNdJl7D",
+      "name": "Shikamaru Nara Master",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6801
+    },
+    {
+      "id": "H_LFZofY5z",
+      "name": "Ino Yamanaka Master",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 606
+    },
+    {
+      "id": "RkW8VLsi9j",
+      "name": "Choji Akimichi Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1243
+    },
+    {
+      "id": "Hfc2KYeAZk",
+      "name": "Rock Lee Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 3760
+    },
+    {
+      "id": "kcLihNTr1m",
+      "name": "Neji Hyuga Master",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2686
+    },
+    {
+      "id": "j5eIz4IE3Y",
+      "name": "Tenten Master",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2483
+    },
+    {
+      "id": "HpCh9PB7bq",
+      "name": "Might Guy Master",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5742
+    },
+    {
+      "id": "F-bD8ZiMTu",
+      "name": "Gaara Master",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 1566
+    },
+    {
+      "id": "IHzflU3WUW",
+      "name": "Temari Master",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 4607
+    },
+    {
+      "id": "_Ybf4FPzbe",
+      "name": "Kankuro Master",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6986
+    },
+    {
+      "id": "V_rJebubOm",
+      "name": "Jiraiya Master",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 3534
+    },
+    {
+      "id": "U1oVDSwtQ5",
+      "name": "Tsunade Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 7890
+    },
+    {
+      "id": "r_T0NXvyCB",
+      "name": "Orochimaru Master",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 8733
+    },
+    {
+      "id": "DkbIrWBD4N",
+      "name": "Itachi Uchiha Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3850
+    },
+    {
+      "id": "NDeUD6tDOT",
+      "name": "Kisame Hoshigaki Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 2976
+    },
+    {
+      "id": "2mNn9bVqaK",
+      "name": "Deidara Master",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 1118
+    },
+    {
+      "id": "PsxgvVUl7o",
+      "name": "Sasori Master",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2546
+    },
+    {
+      "id": "HiX9jcV67N",
+      "name": "Pain Master",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 3717
+    },
+    {
+      "id": "8mREDAJgcB",
+      "name": "Konan Master",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 3757
+    },
+    {
+      "id": "J6oVnLnH2X",
+      "name": "Obito Uchiha Master",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 5733
+    },
+    {
+      "id": "KgEroMk5cM",
+      "name": "Madara Uchiha Master",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 6611
+    },
+    {
+      "id": "efZeAh6nM0",
+      "name": "Hashirama Senju Master",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 8450
+    },
+    {
+      "id": "GwF5ITsziG",
+      "name": "Tobirama Senju Master",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 1429
+    },
+    {
+      "id": "gQ7OlDgqzV",
+      "name": "Hiruzen Sarutobi Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 2972
+    },
+    {
+      "id": "yeHQZjqy_p",
+      "name": "Minato Namikaze Master",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 8138
+    },
+    {
+      "id": "vcrBUC9-JR",
+      "name": "Kushina Uzumaki Master",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 7386
+    },
+    {
+      "id": "-GWLvG5j06",
+      "name": "Asuma Sarutobi Master",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2842
+    },
+    {
+      "id": "FmjGuMjHyc",
+      "name": "Kurenai Yuhi Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6189
+    },
+    {
+      "id": "Dd4JUdQ4KQ",
+      "name": "Shino Aburame Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 667
+    },
+    {
+      "id": "y91uN2LxFu",
+      "name": "Kiba Inuzuka Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 7723
+    },
+    {
+      "id": "dVHrSNSBXu",
+      "name": "Akamaru Master",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 7390
+    },
+    {
+      "id": "xCpGGFxtge",
+      "name": "Iruka Umino Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 633
+    },
+    {
+      "id": "Y6x_WMnLw2",
+      "name": "Anko Mitarashi Master",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 2371
+    },
+    {
+      "id": "aSS8JMgN0T",
+      "name": "Yamato Master",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 7122
+    },
+    {
+      "id": "YI3sfhgPdg",
+      "name": "Sai Master",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 7833
+    },
+    {
+      "id": "aLy2B1tqCa",
+      "name": "Killer Bee Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 719
+    },
+    {
+      "id": "lRNOkMbnm5",
+      "name": "A (Raikage) Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6505
+    },
+    {
+      "id": "AuKOIefch8",
+      "name": "Mei Terumi Master",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7007
+    },
+    {
+      "id": "lpmuntrr2P",
+      "name": "Onoki Master",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 1807
+    },
+    {
+      "id": "t5NrHtWGyG",
+      "name": "Danzo Shimura Master",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3633
+    },
+    {
+      "id": "MFZrT_lNEy",
+      "name": "Kabuto Yakushi Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 5140
+    },
+    {
+      "id": "XaDzXAwg9Y",
+      "name": "Hidan Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 5163
+    },
+    {
+      "id": "ubqjiCSrmP",
+      "name": "Kakuzu Master",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 185
+    },
+    {
+      "id": "mt04FdFA_D",
+      "name": "Zetsu Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 8456
+    },
+    {
+      "id": "BiCqHs-QC2",
+      "name": "Nagato Master",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5853
+    },
+    {
+      "id": "RMkODIhMP2",
+      "name": "Yahiko Master",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 9998
+    },
+    {
+      "id": "YR6Svk_pII",
+      "name": "Shisui Uchiha Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1926
+    },
+    {
+      "id": "Wpg2erIALp",
+      "name": "Izuna Uchiha Master",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 7964
+    },
+    {
+      "id": "qR6RiLWHLK",
+      "name": "Indra Otsutsuki Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 4382
+    },
+    {
+      "id": "eBfxqjg19O",
+      "name": "Ashura Otsutsuki Master",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 5250
+    },
+    {
+      "id": "lte2mwwBwt",
+      "name": "Hagoromo Otsutsuki Master",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 6572
+    },
+    {
+      "id": "LgMKyDgmeN",
+      "name": "Kaguya Otsutsuki Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3828
+    },
+    {
+      "id": "MpG5QmMCrV",
+      "name": "Hamura Otsutsuki Master",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 3249
+    },
+    {
+      "id": "gHjYJxqSMb",
+      "name": "Toneri Otsutsuki Master",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 7818
+    },
+    {
+      "id": "ZCjCk4r-ic",
+      "name": "Momoshiki Otsutsuki Master",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 1031
+    },
+    {
+      "id": "aa45n3Exlw",
+      "name": "Kinshiki Otsutsuki Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 6357
+    },
+    {
+      "id": "jD7bpdx-K2",
+      "name": "Boruto Uzumaki Master",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 2728
+    },
+    {
+      "id": "Tgalycik_2",
+      "name": "Sarada Uchiha Master",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 5211
+    },
+    {
+      "id": "8I8v5K7QPe",
+      "name": "Mitsuki Master",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 7409
+    },
+    {
+      "id": "ssKjae466I",
+      "name": "Kawaki Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6909
+    },
+    {
+      "id": "0ihWUchOs_",
+      "name": "Himawari Uzumaki Master",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 4281
+    },
+    {
+      "id": "zGBSK_D3p0",
+      "name": "Konohamaru Sarutobi Master",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8033
+    },
+    {
+      "id": "BWYAUSdfSy",
+      "name": "Hanabi Hyuga Master",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7693
+    },
+    {
+      "id": "fTiXK9nKQ2",
+      "name": "Metal Lee Master",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2149
+    },
+    {
+      "id": "WO-bGaaV0i",
+      "name": "Inojin Yamanaka Master",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 114
+    },
+    {
+      "id": "4cKdy0Py8X",
+      "name": "Shikadai Nara Master",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8082
+    },
+    {
+      "id": "NFVaWu4WqW",
+      "name": "Chocho Akimichi Master",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5156
+    },
+    {
+      "id": "jJp3IYTv-t",
+      "name": "Zabuza Momochi Master",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7325
+    },
+    {
+      "id": "Ryt9qpbYXm",
+      "name": "Haku Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1798
+    },
+    {
+      "id": "iPofaJUf3S",
+      "name": "Suigetsu Hozuki Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2994
+    },
+    {
+      "id": "o8QEwyCPEe",
+      "name": "Karin Uzumaki Master",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 3309
+    },
+    {
+      "id": "KFVzAOvPnC",
+      "name": "Jugo Master",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 9460
+    },
+    {
+      "id": "dOe3T1zYJh",
+      "name": "Tayuya Master",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 6516
+    },
+    {
+      "id": "MSRA5eDYhU",
+      "name": "Kidomaru Master",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2998
+    },
+    {
+      "id": "g39JB8aIf9",
+      "name": "Sakon Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3677
+    },
+    {
+      "id": "4VfoJT_70-",
+      "name": "Jirobo Master",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 3090
+    },
+    {
+      "id": "MlZbj1jyrG",
+      "name": "Kimimaro Master",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 9377
+    },
+    {
+      "id": "k86JjbfFpf",
+      "name": "Guren Master",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5322
+    },
+    {
+      "id": "vp9kCrafTr",
+      "name": "Utakata Master",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 7040
+    },
+    {
+      "id": "DvVi6C7ym5",
+      "name": "Fu Master",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 8456
+    },
+    {
+      "id": "p6wpxU9ESN",
+      "name": "Han Master",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1571
+    },
+    {
+      "id": "-XZaAjILqZ",
+      "name": "Roshi Master",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 8570
+    },
+    {
+      "id": "4cYB67NSye",
+      "name": "Yagura Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8491
+    },
+    {
+      "id": "0Rt6spuCjT",
+      "name": "Chiyo Master",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4580
+    },
+    {
+      "id": "xIXdOXovev",
+      "name": "Ebizo Master",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6571
+    },
+    {
+      "id": "-8KSDvgt0v",
+      "name": "Pakura Master",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 1873
+    },
+    {
+      "id": "w_iptRX_Vr",
+      "name": "Maki Master",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4743
+    },
+    {
+      "id": "6yJynazVlS",
+      "name": "Naruto Uzumaki Apprentice",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 4398
+    },
+    {
+      "id": "STLB5zPRr6",
+      "name": "Sasuke Uchiha Apprentice",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 6305
+    },
+    {
+      "id": "Xq1Kcfwb4T",
+      "name": "Sakura Haruno Apprentice",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2914
+    },
+    {
+      "id": "xJVDGvXP1A",
+      "name": "Kakashi Hatake Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 461
+    },
+    {
+      "id": "mwNA1lQW7L",
+      "name": "Hinata Hyuga Apprentice",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 4203
+    },
+    {
+      "id": "P6CQNOlFw9",
+      "name": "Shikamaru Nara Apprentice",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5440
+    },
+    {
+      "id": "Nv7-7odD8W",
+      "name": "Ino Yamanaka Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 298
+    },
+    {
+      "id": "JzNGIJHECj",
+      "name": "Choji Akimichi Apprentice",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3406
+    },
+    {
+      "id": "nCaG9gppPU",
+      "name": "Rock Lee Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2668
+    },
+    {
+      "id": "ajGEb_oU_d",
+      "name": "Neji Hyuga Apprentice",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4285
+    },
+    {
+      "id": "UF_twJrfx8",
+      "name": "Tenten Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2886
+    },
+    {
+      "id": "6hMAS7ZauC",
+      "name": "Might Guy Apprentice",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 2421
+    },
+    {
+      "id": "F0w1p64OIa",
+      "name": "Gaara Apprentice",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 3956
+    },
+    {
+      "id": "WPzhbrysGV",
+      "name": "Temari Apprentice",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 7808
+    },
+    {
+      "id": "UqFbihBA3I",
+      "name": "Kankuro Apprentice",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 3004
+    },
+    {
+      "id": "_FzK2qZcSR",
+      "name": "Jiraiya Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 261
+    },
+    {
+      "id": "4YsI7JqS3I",
+      "name": "Tsunade Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 1494
+    },
+    {
+      "id": "nPpvpUT8oc",
+      "name": "Orochimaru Apprentice",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 5086
+    },
+    {
+      "id": "RKKl90pBsn",
+      "name": "Itachi Uchiha Apprentice",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2719
+    },
+    {
+      "id": "8SgkZ1SKCq",
+      "name": "Kisame Hoshigaki Apprentice",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 7734
+    },
+    {
+      "id": "2QYju38SRV",
+      "name": "Deidara Apprentice",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4018
+    },
+    {
+      "id": "nVMXT9M7ck",
+      "name": "Sasori Apprentice",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 4432
+    },
+    {
+      "id": "U6Ys9VxwMg",
+      "name": "Pain Apprentice",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 5975
+    },
+    {
+      "id": "ZBF-22n_FE",
+      "name": "Konan Apprentice",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7861
+    },
+    {
+      "id": "Dlmrj29TVc",
+      "name": "Obito Uchiha Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2348
+    },
+    {
+      "id": "RE4q3sMGi2",
+      "name": "Madara Uchiha Apprentice",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 737
+    },
+    {
+      "id": "xyTDMrvV3J",
+      "name": "Hashirama Senju Apprentice",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5382
+    },
+    {
+      "id": "510H1Pk9Q1",
+      "name": "Tobirama Senju Apprentice",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 6998
+    },
+    {
+      "id": "hCtOl4yzwC",
+      "name": "Hiruzen Sarutobi Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2914
+    },
+    {
+      "id": "ygwUGfw38M",
+      "name": "Minato Namikaze Apprentice",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 9522
+    },
+    {
+      "id": "KqPzD22kUb",
+      "name": "Kushina Uzumaki Apprentice",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4073
+    },
+    {
+      "id": "7x9JBAQrVt",
+      "name": "Asuma Sarutobi Apprentice",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 3585
+    },
+    {
+      "id": "Sdfbq-iE-x",
+      "name": "Kurenai Yuhi Apprentice",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1897
+    },
+    {
+      "id": "YckgOF7ARx",
+      "name": "Shino Aburame Apprentice",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 2423
+    },
+    {
+      "id": "nr0O-YvoBP",
+      "name": "Kiba Inuzuka Apprentice",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1756
+    },
+    {
+      "id": "eGTfcuonjN",
+      "name": "Akamaru Apprentice",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 8242
+    },
+    {
+      "id": "j5GhVegsor",
+      "name": "Iruka Umino Apprentice",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4633
+    },
+    {
+      "id": "IzYQ3KZG3G",
+      "name": "Anko Mitarashi Apprentice",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 6606
+    },
+    {
+      "id": "0awrfZb-Mj",
+      "name": "Yamato Apprentice",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 6962
+    },
+    {
+      "id": "qjQbUXl8I1",
+      "name": "Sai Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 1728
+    },
+    {
+      "id": "FKMSakyfUC",
+      "name": "Killer Bee Apprentice",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 3008
+    },
+    {
+      "id": "ZN7XneV12m",
+      "name": "A (Raikage) Apprentice",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 6402
+    },
+    {
+      "id": "tNwdetZsRX",
+      "name": "Mei Terumi Apprentice",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 6764
+    },
+    {
+      "id": "228xLjX27s",
+      "name": "Onoki Apprentice",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 8269
+    },
+    {
+      "id": "zitb1HASQS",
+      "name": "Danzo Shimura Apprentice",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7199
+    },
+    {
+      "id": "jWE74IhQjc",
+      "name": "Kabuto Yakushi Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 2378
+    },
+    {
+      "id": "acIm0AgCxO",
+      "name": "Hidan Apprentice",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7414
+    },
+    {
+      "id": "8Y-NerUalz",
+      "name": "Kakuzu Apprentice",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 5938
+    },
+    {
+      "id": "SfkBDFJy-Y",
+      "name": "Zetsu Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3096
+    },
+    {
+      "id": "VhAqk5tEUp",
+      "name": "Nagato Apprentice",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2306
+    },
+    {
+      "id": "qrGijuCSo9",
+      "name": "Yahiko Apprentice",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 6788
+    },
+    {
+      "id": "BnWJ0zXeB0",
+      "name": "Shisui Uchiha Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 7818
+    },
+    {
+      "id": "dukiBf0OTH",
+      "name": "Izuna Uchiha Apprentice",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 2864
+    },
+    {
+      "id": "VTdgd4l51K",
+      "name": "Indra Otsutsuki Apprentice",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1926
+    },
+    {
+      "id": "hwHE8AY8Vb",
+      "name": "Ashura Otsutsuki Apprentice",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1294
+    },
+    {
+      "id": "IryxXduWV0",
+      "name": "Hagoromo Otsutsuki Apprentice",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8213
+    },
+    {
+      "id": "LAejEfBUmt",
+      "name": "Kaguya Otsutsuki Apprentice",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 895
+    },
+    {
+      "id": "SZhXZFdkEz",
+      "name": "Hamura Otsutsuki Apprentice",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 973
+    },
+    {
+      "id": "0n0hNi1lgl",
+      "name": "Toneri Otsutsuki Apprentice",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 3826
+    },
+    {
+      "id": "JFC_ySIHUz",
+      "name": "Momoshiki Otsutsuki Apprentice",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 4262
+    },
+    {
+      "id": "GFtblJoVQP",
+      "name": "Kinshiki Otsutsuki Apprentice",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 7083
+    },
+    {
+      "id": "SrRTSi3Cf9",
+      "name": "Boruto Uzumaki Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5654
+    },
+    {
+      "id": "sZbl9VvGK8",
+      "name": "Sarada Uchiha Apprentice",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2751
+    },
+    {
+      "id": "b7x9rGqsfV",
+      "name": "Mitsuki Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 9790
+    },
+    {
+      "id": "pJlMvQtgrn",
+      "name": "Kawaki Apprentice",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 3632
+    },
+    {
+      "id": "3FDQbKzSs0",
+      "name": "Himawari Uzumaki Apprentice",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2839
+    },
+    {
+      "id": "59ltQLVUGx",
+      "name": "Konohamaru Sarutobi Apprentice",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 2368
+    },
+    {
+      "id": "R2bFhw4ww0",
+      "name": "Hanabi Hyuga Apprentice",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 1127
+    },
+    {
+      "id": "eyIfz5m3cE",
+      "name": "Metal Lee Apprentice",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 1778
+    },
+    {
+      "id": "LHEzuQPVfF",
+      "name": "Inojin Yamanaka Apprentice",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 5131
+    },
+    {
+      "id": "cOo1a4eVpu",
+      "name": "Shikadai Nara Apprentice",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9969
+    },
+    {
+      "id": "Y1iVSM0l47",
+      "name": "Chocho Akimichi Apprentice",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 2799
+    },
+    {
+      "id": "jh6AIUQ4Mq",
+      "name": "Zabuza Momochi Apprentice",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 8375
+    },
+    {
+      "id": "phWQSAlmCz",
+      "name": "Haku Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6492
+    },
+    {
+      "id": "feqKgNL0X-",
+      "name": "Suigetsu Hozuki Apprentice",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 765
+    },
+    {
+      "id": "i6Ks39fz_X",
+      "name": "Karin Uzumaki Apprentice",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 572
+    },
+    {
+      "id": "3cwUX123lB",
+      "name": "Jugo Apprentice",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 4233
+    },
+    {
+      "id": "8pcyeEjPhn",
+      "name": "Tayuya Apprentice",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1286
+    },
+    {
+      "id": "4cAbs80i31",
+      "name": "Kidomaru Apprentice",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 1069
+    },
+    {
+      "id": "0nKO5GrTb4",
+      "name": "Sakon Apprentice",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 942
+    },
+    {
+      "id": "D8RSpeOl79",
+      "name": "Jirobo Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 594
+    },
+    {
+      "id": "VdBSO7hZxy",
+      "name": "Kimimaro Apprentice",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8365
+    },
+    {
+      "id": "hF7KVrVPpR",
+      "name": "Guren Apprentice",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4340
+    },
+    {
+      "id": "t6Ed_5sFS9",
+      "name": "Utakata Apprentice",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 6670
+    },
+    {
+      "id": "GJbbNHyKxf",
+      "name": "Fu Apprentice",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 187
+    },
+    {
+      "id": "mvnyr7HRyo",
+      "name": "Han Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 9094
+    },
+    {
+      "id": "_yw5genVLE",
+      "name": "Roshi Apprentice",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 2651
+    },
+    {
+      "id": "4IzlH0FzP5",
+      "name": "Yagura Apprentice",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 9840
+    },
+    {
+      "id": "wWLstny-f5",
+      "name": "Chiyo Apprentice",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 2235
+    },
+    {
+      "id": "VmHs7k_nbK",
+      "name": "Ebizo Apprentice",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 286
+    },
+    {
+      "id": "Nx7gZxokOZ",
+      "name": "Pakura Apprentice",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 2249
+    },
+    {
+      "id": "J0xszuEX_b",
+      "name": "Maki Apprentice",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6539
+    },
+    {
+      "id": "l6GjBTnXHe",
+      "name": "Naruto Uzumaki Guardian",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 9215
+    },
+    {
+      "id": "v1Jq2CvO3v",
+      "name": "Sasuke Uchiha Guardian",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 4917
+    },
+    {
+      "id": "2IdvUo_mWW",
+      "name": "Sakura Haruno Guardian",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 5104
+    },
+    {
+      "id": "aEmT-nPxx6",
+      "name": "Kakashi Hatake Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3231
+    },
+    {
+      "id": "DB1AHUvicm",
+      "name": "Hinata Hyuga Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 4101
+    },
+    {
+      "id": "bD3pnKYEJI",
+      "name": "Shikamaru Nara Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5724
+    },
+    {
+      "id": "ZKiz9EYhzJ",
+      "name": "Ino Yamanaka Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 4826
+    },
+    {
+      "id": "qLJ3KPxtBF",
+      "name": "Choji Akimichi Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 522
+    },
+    {
+      "id": "9-6bqgCy_9",
+      "name": "Rock Lee Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 121
+    },
+    {
+      "id": "aF4hieGg23",
+      "name": "Neji Hyuga Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6221
+    },
+    {
+      "id": "X4QNttt7x0",
+      "name": "Tenten Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 860
+    },
+    {
+      "id": "BiJ_gt_l4x",
+      "name": "Might Guy Guardian",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1333
+    },
+    {
+      "id": "d72dHUVrK6",
+      "name": "Gaara Guardian",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3882
+    },
+    {
+      "id": "d_sWGbIdoP",
+      "name": "Temari Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 3492
+    },
+    {
+      "id": "oNLsq_ZZvT",
+      "name": "Kankuro Guardian",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1909
+    },
+    {
+      "id": "7GFIfLof9W",
+      "name": "Jiraiya Guardian",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 4198
+    },
+    {
+      "id": "TEvrX_1Ya8",
+      "name": "Tsunade Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5608
+    },
+    {
+      "id": "ihTZ7mMRIW",
+      "name": "Orochimaru Guardian",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 7182
+    },
+    {
+      "id": "Eofnh2KDyh",
+      "name": "Itachi Uchiha Guardian",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1451
+    },
+    {
+      "id": "r-6nSH3xdh",
+      "name": "Kisame Hoshigaki Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 6609
+    },
+    {
+      "id": "vItgcWbkNF",
+      "name": "Deidara Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2255
+    },
+    {
+      "id": "s9IaU834-V",
+      "name": "Sasori Guardian",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 6149
+    },
+    {
+      "id": "9PE3Tccq3o",
+      "name": "Pain Guardian",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 6848
+    },
+    {
+      "id": "JO3UdEiWcY",
+      "name": "Konan Guardian",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1619
+    },
+    {
+      "id": "27fakS8wEb",
+      "name": "Obito Uchiha Guardian",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 1642
+    },
+    {
+      "id": "qoal6Qoy5t",
+      "name": "Madara Uchiha Guardian",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8001
+    },
+    {
+      "id": "z3M97Kznok",
+      "name": "Hashirama Senju Guardian",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 1970
+    },
+    {
+      "id": "3-OHKZnt_H",
+      "name": "Tobirama Senju Guardian",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 2345
+    },
+    {
+      "id": "Bu4siXg7Jm",
+      "name": "Hiruzen Sarutobi Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 9525
+    },
+    {
+      "id": "X8Rgy_HP6I",
+      "name": "Minato Namikaze Guardian",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 3521
+    },
+    {
+      "id": "h9Qmm-Ojo8",
+      "name": "Kushina Uzumaki Guardian",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 6082
+    },
+    {
+      "id": "5K7LeAH7ck",
+      "name": "Asuma Sarutobi Guardian",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 1539
+    },
+    {
+      "id": "tIYOOnW96J",
+      "name": "Kurenai Yuhi Guardian",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 7933
+    },
+    {
+      "id": "ufYx3xmKEk",
+      "name": "Shino Aburame Guardian",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4904
+    },
+    {
+      "id": "jxCOo3RJTe",
+      "name": "Kiba Inuzuka Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 1468
+    },
+    {
+      "id": "MannvwelJG",
+      "name": "Akamaru Guardian",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 6825
+    },
+    {
+      "id": "IeWZGT3XgM",
+      "name": "Iruka Umino Guardian",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2509
+    },
+    {
+      "id": "oLuik-Sg-8",
+      "name": "Anko Mitarashi Guardian",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 3414
+    },
+    {
+      "id": "wo5NRLLcM_",
+      "name": "Yamato Guardian",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 3429
+    },
+    {
+      "id": "L6ab3yqSFY",
+      "name": "Sai Guardian",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 9843
+    },
+    {
+      "id": "JcCE7FXgUk",
+      "name": "Killer Bee Guardian",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 2647
+    },
+    {
+      "id": "kK0JThgprB",
+      "name": "A (Raikage) Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 5620
+    },
+    {
+      "id": "4waiDqevTM",
+      "name": "Mei Terumi Guardian",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 7760
+    },
+    {
+      "id": "BVMBLS1Fmx",
+      "name": "Onoki Guardian",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 9707
+    },
+    {
+      "id": "BsJTqxM5uM",
+      "name": "Danzo Shimura Guardian",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9714
+    },
+    {
+      "id": "9ldRmQ9CS3",
+      "name": "Kabuto Yakushi Guardian",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 1001
+    },
+    {
+      "id": "dr3VfW_jT7",
+      "name": "Hidan Guardian",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 7034
+    },
+    {
+      "id": "IeNq6wRyAh",
+      "name": "Kakuzu Guardian",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 8845
+    },
+    {
+      "id": "M6BZNbWPqv",
+      "name": "Zetsu Guardian",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4887
+    },
+    {
+      "id": "fhVnaAG9sz",
+      "name": "Nagato Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 6282
+    },
+    {
+      "id": "2ntIl8V90g",
+      "name": "Yahiko Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 9413
+    },
+    {
+      "id": "QyUWUQg9aA",
+      "name": "Shisui Uchiha Guardian",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8470
+    },
+    {
+      "id": "gQ_v1LTuz_",
+      "name": "Izuna Uchiha Guardian",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 8500
+    },
+    {
+      "id": "bpy6ztZAQi",
+      "name": "Indra Otsutsuki Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 2545
+    },
+    {
+      "id": "qcdxYh0bQE",
+      "name": "Ashura Otsutsuki Guardian",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 3910
+    },
+    {
+      "id": "1rZJ3uq0l-",
+      "name": "Hagoromo Otsutsuki Guardian",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 1566
+    },
+    {
+      "id": "K1qlwnzOuB",
+      "name": "Kaguya Otsutsuki Guardian",
+      "location": "Kiri",
+      "health": "Critical",
+      "power": 2151
+    },
+    {
+      "id": "dvIUfQW2SP",
+      "name": "Hamura Otsutsuki Guardian",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9613
+    },
+    {
+      "id": "OrDWc6z041",
+      "name": "Toneri Otsutsuki Guardian",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 5862
+    },
+    {
+      "id": "iM5fMcotb2",
+      "name": "Momoshiki Otsutsuki Guardian",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 8920
+    },
+    {
+      "id": "FJvoYPH7OU",
+      "name": "Kinshiki Otsutsuki Guardian",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 8088
+    },
+    {
+      "id": "royCRdXC3O",
+      "name": "Boruto Uzumaki Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 2895
+    },
+    {
+      "id": "5alWAZHvgG",
+      "name": "Sarada Uchiha Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 3723
+    },
+    {
+      "id": "fP67n2yWhm",
+      "name": "Mitsuki Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 8537
+    },
+    {
+      "id": "NsbdBdqm_L",
+      "name": "Kawaki Guardian",
+      "location": "Kumo",
+      "health": "Healthy",
+      "power": 1712
+    },
+    {
+      "id": "myhwyW9tdH",
+      "name": "Himawari Uzumaki Guardian",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 3899
+    },
+    {
+      "id": "SmcmQCC4xz",
+      "name": "Konohamaru Sarutobi Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 359
+    },
+    {
+      "id": "9-nZFr7C2R",
+      "name": "Hanabi Hyuga Guardian",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 3342
+    },
+    {
+      "id": "NvoavCv2er",
+      "name": "Metal Lee Guardian",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 7665
+    },
+    {
+      "id": "G-ikB-eOCg",
+      "name": "Inojin Yamanaka Guardian",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 7347
+    },
+    {
+      "id": "0qfJwfXM74",
+      "name": "Shikadai Nara Guardian",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4601
+    },
+    {
+      "id": "t2qRZPr5OG",
+      "name": "Chocho Akimichi Guardian",
+      "location": "Suna",
+      "health": "Critical",
+      "power": 5009
+    },
+    {
+      "id": "92mZodLee7",
+      "name": "Zabuza Momochi Guardian",
+      "location": "Suna",
+      "health": "Injured",
+      "power": 5267
+    },
+    {
+      "id": "2zDtKV1ul1",
+      "name": "Haku Guardian",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 3115
+    },
+    {
+      "id": "0MGsMIMsYT",
+      "name": "Suigetsu Hozuki Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 2629
+    },
+    {
+      "id": "4-deWfbJdl",
+      "name": "Karin Uzumaki Guardian",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 1642
+    },
+    {
+      "id": "yeBgOcb-U-",
+      "name": "Jugo Guardian",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 7746
+    },
+    {
+      "id": "465BlHnawM",
+      "name": "Tayuya Guardian",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 2398
+    },
+    {
+      "id": "j-RHpbSYxX",
+      "name": "Kidomaru Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 689
+    },
+    {
+      "id": "hxbhalJfeW",
+      "name": "Sakon Guardian",
+      "location": "Kiri",
+      "health": "Healthy",
+      "power": 8323
+    },
+    {
+      "id": "ucwwQKVafr",
+      "name": "Jirobo Guardian",
+      "location": "Kumo",
+      "health": "Injured",
+      "power": 816
+    },
+    {
+      "id": "apKKeoUTin",
+      "name": "Kimimaro Guardian",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 7163
+    },
+    {
+      "id": "A0YPbzmOrS",
+      "name": "Guren Guardian",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 2983
+    },
+    {
+      "id": "5mk8eiONCy",
+      "name": "Utakata Guardian",
+      "location": "Konoha",
+      "health": "Injured",
+      "power": 8601
+    },
+    {
+      "id": "3J1NAgFmHE",
+      "name": "Fu Guardian",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 6547
+    },
+    {
+      "id": "fHLVJXA6JK",
+      "name": "Han Guardian",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 5088
+    },
+    {
+      "id": "zeCVGQ53m3",
+      "name": "Roshi Guardian",
+      "location": "Konoha",
+      "health": "Healthy",
+      "power": 4736
+    },
+    {
+      "id": "cSlaV3eabv",
+      "name": "Yagura Guardian",
+      "location": "Suna",
+      "health": "Healthy",
+      "power": 1689
+    },
+    {
+      "id": "ruPyegh3ma",
+      "name": "Chiyo Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 6393
+    },
+    {
+      "id": "WlgnfqkRfW",
+      "name": "Ebizo Guardian",
+      "location": "Iwa",
+      "health": "Healthy",
+      "power": 7223
+    },
+    {
+      "id": "9S-W0aUXdp",
+      "name": "Pakura Guardian",
+      "location": "Iwa",
+      "health": "Critical",
+      "power": 8900
+    },
+    {
+      "id": "Vs0iYX9itZ",
+      "name": "Maki Guardian",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 4235
+    },
+    {
+      "id": "FYDI8pxVKl",
+      "name": "Naruto Uzumaki Protector",
+      "location": "Kumo",
+      "health": "Critical",
+      "power": 5750
+    },
+    {
+      "id": "xKrhYkOfrC",
+      "name": "Sasuke Uchiha Protector",
+      "location": "Kiri",
+      "health": "Injured",
+      "power": 9324
+    },
+    {
+      "id": "7F3O8xn7vL",
+      "name": "Sakura Haruno Protector",
+      "location": "Konoha",
+      "health": "Critical",
+      "power": 7933
+    },
+    {
+      "id": "ap1paflA_B",
+      "name": "Kakashi Hatake Protector",
+      "location": "Iwa",
+      "health": "Injured",
+      "power": 8342
+    }
+  ]
+}
